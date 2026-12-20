@@ -1,10 +1,10 @@
 # OpenBonkDS player guide
 
-[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.2) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
+[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.3) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
 
 ## Installation
 
-Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.2/OpenBonkDS.apk) from the release. Open it on the Thor using the package installer. The DS build has its own app icon and package. Look for **OpenBonkDS** if you also use the original OpenBonk.
+Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.3/OpenBonkDS.apk) from the release. Open it on the Thor using the package installer. The DS build has its own app icon and package. Look for **OpenBonkDS** if you also use the original OpenBonk.
 
 ### Option 1 — Import from a computer
 
@@ -60,7 +60,9 @@ After play, **Runs** lists the most recent 20 local snapshots, including unfinis
 
 Press **Select** to focus the lower screen. Move with the D-pad or stick, press **A** to confirm and **B** to back out. **L / R** adjusts a slider or zoom. Use **Controls → Remap** to swap button pairs. Use **Game UI** for the game's full settings.
 
-Press **Start → Y** for Thor controls. Tap the light readout to return to system brightness. App brightness affects the game windows. Touch vibration follows Android feedback settings. **Lower screen** adjusts tool placement, orientation and the idle dimmer.
+Press **Start → Y** for Thor controls. Tap the light readout to return to system brightness. App brightness affects the game windows. Touch vibration follows Android feedback settings. **Lower screen** adjusts tool placement, orientation and auto-dim.
+
+Auto-dim is off by default. If you’ve already set a preference, updates keep it. To enable dimming, open **Start → Y → Lower screen** and tap **Auto-dim off**. The button changes to **Dim after 60s**. After a minute without input, only the lower screen darkens. A tap or button press brightens it again.
 
 | If you prefer… | Choose | What changes |
 | --- | --- | --- |
@@ -101,7 +103,7 @@ The launcher can pause uploads when the Android profile keeps some claims separa
 | The upper minimap returned | This is the single-screen fallback. Check that the lower display is active, then reopen the map. |
 | I cannot move the lower selection | Press **Select** to move focus. Press **B** to return. |
 | An upgrade tap does nothing | Wait for the offer animation to finish, then choose it once. Use **Game controls** for the original interface. |
-| Only the lower screen gets dim | Auto-dim is on by default. A tap or button press wakes the screen. Press **Start → Y → Lower screen** and tap **Dim after 60s** to switch it to **Auto-dim off**. |
+| Only the lower screen gets dim | Open **Start → Y → Lower screen**. If the button reads **Dim after 60s**, tap it once so it reads **Auto-dim off**. |
 | The title drops to 30 FPS | Balanced and Eco 60 reduce idle rendering. Touch or use the pad to wake it. Battery also limits active play. |
 | Large waves slow down | Try Balanced or Eco 60. Dense combat can still fall below 60 FPS. |
 | A run is missing after an update | Check **Runs** for a summary. A terminated process cannot resume its world. |

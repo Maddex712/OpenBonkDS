@@ -10,7 +10,7 @@
   <a href="https://github.com/Maddex712/OpenBonkDS/releases/latest"><img src="https://img.shields.io/github/v/release/Maddex712/OpenBonkDS?include_prereleases&amp;label=Release" alt="Release"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.2/OpenBonkDS.apk"><img src="https://img.shields.io/badge/Download-OpenBonkDS_APK-008CFF?style=for-the-badge" alt="Download signed OpenBonkDS APK"></a>
+  <a href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.3/OpenBonkDS.apk"><img src="https://img.shields.io/badge/Download-OpenBonkDS_APK-008CFF?style=for-the-badge" alt="Download signed OpenBonkDS APK"></a>
   <a href="https://maddex712.github.io/OpenBonkDS/"><img src="https://img.shields.io/badge/Explore-Both_Screens-14745c?style=for-the-badge" alt="Interactive screenshot tour"></a>
 </p>
 
@@ -18,20 +18,25 @@
   <a href="#what-changes-with-two-screens">Single screen vs. OpenBonkDS</a> · <a href="#touchscreen-features">Touchscreen features</a> · <a href="GUIDE.md">Setup and controls</a>
 </p>
 
-## [What’s new in v0.1.45-ds.2](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.2)
+## [What’s new in v0.1.45-ds.3](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.3)
 
-**You can take an upgrade straight from the comparison screen.** Your current gear and stats stay on top while the touchscreen shows what each choice would change. Tap **Take** under either card and the live map comes back.
+**The lower screen now stays bright by default.** You can study the map or weigh two upgrades for more than a minute without having to tap the screen to brighten it.
+
+If you’ve already chosen an auto-dim setting, OpenBonkDS remembers it. To change it, open **Start → Y → Lower screen**. [See how the toggle works](#lower-screen-brightness).
 
 <p align="center">
   <a href="shots/compare.png"><img src="shots/compare.png" width="380" alt="Evasion Tome and Firestaff with stat changes and a Take button under each offer"></a>
   <a href="shots/direction.png"><img src="shots/direction.png" width="380" alt="A gold arrow points toward a boss altar 210 metres away"></a>
 </p>
-<p align="center"><em>Pick an upgrade on the left. Follow an offscreen target on the right.</em></p>
+<p align="center"><em>Compare two upgrades while your gear stays visible above, or follow the gold arrow to an offscreen target.</em></p>
 
-- **Touch controls** now cover character and stage selection, chest rewards, shrine choices and merchant purchases.
+### On the Thor’s lower screen
+
+- **Compare** shows stat changes side by side. Tap **Take** under either upgrade to choose it and return to the map.
+- **Touch controls** cover character and stage selection, chest rewards, shrine choices and merchant purchases.
 - **Route → Markers** lets you pin the nearest known chest, shrine or boss altar. A gold arrow points toward your target when it’s beyond the map edge.
 - **Runs → Records** shows personal bests for your hero and stage. Pin up to eight favorites to keep them beyond the last 20 runs.
-- **Sleep and resume** brings the pause controls back to the lower screen when you wake the Thor during a run.
+- **Pause controls** return to the lower screen when you wake the Thor during a run.
 - **Thor backups** and **DS updates** are in the launcher under **Save profile**. [Check for updates or restore a backup](GUIDE.md#updating).
 
 ## What changes with two screens?
@@ -109,12 +114,17 @@ Open **Runs** on the title screen to compare your last 20 attempts. **Timeline**
 
 ### Lower screen brightness
 
-The touchscreen dims after a minute without detected input. To keep it bright, press **Start → Y → Lower screen** and tap **Dim after 60s** until it reads **Auto-dim off**. The setting carries over to your next run.
+Press **Start → Y → Lower screen** during a run. The button shows your current setting. Tap it to switch between the two.
+
+- **Auto-dim off** keeps the touchscreen at its usual brightness. This is the default.
+- **Dim after 60s** darkens the lower screen after a minute without input. Tap the screen or press a button to brighten it again.
+
+This setting affects only OpenBonkDS. The Thor’s system brightness stays the same.
 
 ## Play on the AYN Thor
 
-You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.2/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
+You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.3/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
 
-[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.2)
+[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.3)
 
 OpenBonkDS is an unofficial dual-screen adaptation by [Maddex712](https://github.com/Maddex712), based on [OpenBonk](https://github.com/martin2844/OpenBonk) by martin2844 and contributors. The original game and artwork belong to their creators.
