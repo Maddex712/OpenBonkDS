@@ -2,7 +2,7 @@
 
 <h1 align="center">OpenBonkDS</h1>
 
-<p align="center">Play Megabonk natively on the AYN Thor. Keep combat above and use the touchscreen for the map, upgrades and run history.</p>
+<p align="center">Megabonk on both screens of the AYN Thor.</p>
 
 <p align="center">
   <a href="https://github.com/Maddex712/OpenBonkDS/stargazers"><img src="https://img.shields.io/github/stars/Maddex712/OpenBonkDS?label=Stars&amp;logo=github" alt="Stars"></a>
@@ -15,141 +15,74 @@
 </p>
 
 <p align="center">
-  <a href="#quick-start">Quick start</a> · <a href="#game-screenshots">Game screenshots</a> · <a href="#controls">Controls</a> · <a href="GUIDE.md">Player guide</a> · <a href="https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1">Release notes</a>
+  <a href="#what-changes-with-two-screens">One screen vs. two</a> · <a href="#a-run-in-green-forest">Gameplay</a> · <a href="GUIDE.md">How to play</a>
 </p>
 
-## OpenBonkDS v0.1.45-ds.1
+**Megabonk** is a 3D survival game. Pick a character and dodge waves of enemies while your weapons attack automatically. Collect experience to level up, spend gold on chests and find the portal to challenge the boss. Each run gives you a different mix of weapons, tomes and items to work with.
+
+**OpenBonkDS** brings Megabonk to both screens of the AYN Thor. The fight stays on top. The touchscreen follows your character across the map, shows your choices when you level up and lets you look back at your run once it ends.
 
 <p align="center">
-  <a href="shots/quick.png"><img src="shots/quick.png" width="385" alt="Battery selected on the lower screen during a paused Forest run"></a>
-  <a href="shots/eco.png"><img src="shots/eco.png" width="385" alt="Full boss portal objective after switching to 720p above the live touchscreen map"></a>
+  <a href="shots/forest.png"><img src="shots/forest.png" width="380" alt="Fox entering Green Forest with a live map below"></a>
+  <a href="shots/compare.png"><img src="shots/compare.png" width="380" alt="Cooldown Tome and Lightning Staff side by side below the paused fight"></a>
 </p>
-<p align="center"><em>Press Start, then Y to switch power modes during a run. The full objective stays visible at 720p.</em></p>
+<p align="center"><em>The lower screen follows you through Green Forest, then switches to your upgrade choices when you level up.</em></p>
 
-The first public Thor build adds **Eco 60** for players who prefer smooth movement at 720p. **Battery** caps gameplay at 30 FPS and reduced measured device power by **31%** in a short Green Forest comparison. You can switch back to **Balanced** without restarting the run.
+## What changes with two screens?
 
-### Choose a power mode
+| During a run | Single screen | OpenBonkDS on the Thor |
+| --- | --- | --- |
+| Exploring | A small minimap sits in the corner of the action. | The map moves to the touchscreen. Pan, zoom and mark your next stop while keeping the fight in view. |
+| Leveling up | Upgrade choices appear over the game. | Choices appear below. You can see your current gear and stats above while comparing two upgrades. |
+| Fighting a boss | The boss health bar shares the screen with the fight. | The map zooms out and shows the boss’s health above it on the lower screen. |
+| Pausing | A menu opens between your inventory and stats. | The menu moves below. Your inventory, stats and the paused scene stay visible above. |
 
-| Mode | Upper display | Moving map | Measured draw |
-| --- | --- | --- | ---: |
-| Quality | Original settings | Original rate | — |
-| Balanced | Adaptive resolution, 59.92 FPS in testing | Up to 30 Hz | 6.61 W |
-| Eco 60 | 720p, 59.91 FPS in testing | Up to 20 Hz | Unmeasured |
-| Battery | 720p, 30 FPS cap | Up to 15 Hz | 4.77 W |
+| Single-screen pause menu | OpenBonkDS pause menu |
+| :---: | :---: |
+| [![The original pause menu between inventory and stats](shots/single-pause.png)](shots/single-pause.png) | [![Paused scene above six touchscreen buttons](shots/pause.png)](shots/pause.png) |
 
-The previous settings averaged 6.94 W. We measured whole-device draw during short, stationary Green Forest tests with both displays on and brightness at maximum. Battery life depends on the scene and your settings. [See how we tested](NOTES.md#power-test).
+You can tap the lower screen or press **Select** and use the D-pad and **A**. If the lower map becomes unavailable, the minimap returns to the top screen. Chests and shrines still use the original game controls.
 
+## A run in Green Forest
 
-## Quick start
-
-1. Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS.apk) under **Assets**. Use the APK for installation. The tour ZIP contains screenshots and an offline web page.
-2. Open the APK on the Thor. For an update, export your profile first and install over the existing OpenBonkDS app.
-3. Prepare your own game data. Use the launcher's **Steam** option or select **Megabonk game files ZIP** and choose a ZIP with your compatible Steam installation's <code>Megabonk_Data</code> folder at its root.
-4. Wait for **Data ready**, choose **Controller** or **Touch** and press **Play**. When game data is already ready, tap the launch cover to return to setup before automatic play.
-5. Start Green Forest. Touch a chest on the lower map, open **Route** and choose **Add stop**. Double-tap the map to follow your character again.
-
-[Complete setup, updates and troubleshooting](GUIDE.md#installation) · [APK checksum](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/SHA256SUMS.txt) · [Offline tour](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS-tour.zip)
-
-## Game screenshots
-
-These are paired captures from offline testing on an AYN Thor. Tap any image to inspect both panels at full size. Some show earlier stages of development.
-
-### Map and route planner
+### Find a chest on the way to the boss
 
 <p align="center">
-  <a href="shots/forest.png"><img src="shots/forest.png" width="385" alt="Green Forest entrance and the live map"></a>
-  <a href="shots/route.png"><img src="shots/route.png" width="385" alt="Two chests costing 30 gold at 52 and 55 metres"></a>
+  <a href="shots/route.png"><img src="shots/route.png" width="380" alt="The route planner lists chests 52 and 55 metres away"></a>
+  <a href="shots/boss.png"><img src="shots/boss.png" width="380" alt="Lil Bark’s health bar above the live map"></a>
 </p>
-<p align="center"><em>Find a landmark, check its price and distance, then add it to a route.</em></p>
+<p align="center"><em>Both chests cost 30 gold. Which one is on your way to the portal?</em></p>
 
-The blue arrow follows the character's facing as you rotate the camera. Drag to pan and pinch to zoom. **Shortest route** checks the order of up to six stops from your current position. It uses straight-line distances, so a cliff can still make the longer route faster.
+Tap a chest to check its distance and price. Add up to six stops to a route. **Shortest route** puts them in order by straight-line distance, so you can still take a detour around a cliff or a crowd.
 
-### Bosses and upgrades
+The blue arrow points where your character faces, even when you turn the camera to look behind you. Drag the map to scout ahead, then double-tap to follow your character again.
+
+### Decide what to take at the next level
 
 <p align="center">
-  <a href="shots/boss.png"><img src="shots/boss.png" width="385" alt="Lil Bark at full health above the lower map"></a>
-  <a href="shots/compare.png"><img src="shots/compare.png" width="385" alt="Cooldown Tome and Lightning Staff compared on the lower screen"></a>
+  <a href="shots/level.png"><img src="shots/level.png" width="380" alt="Three upgrade choices below the current inventory and stats"></a>
+  <a href="shots/plan.png"><img src="shots/plan.png" width="380" alt="Equipped Firestaff with its damage and projectile count"></a>
 </p>
-<p align="center"><em>Watch the boss health bar above the map or compare two upgrades while the game waits.</em></p>
+<p align="center"><em>Check what you already have before you pick your next upgrade.</em></p>
 
-**Compare** lets you inspect two offers before committing. Use **Back to offers** to choose one. **Game controls** returns to the original interface for rerolls, skips and banishes.
+Want your Firestaff to fire faster, or would you rather add a second attack? **Compare** lets you put a Cooldown Tome next to a Lightning Staff and read what each one does. Go back to the offers to pick one. **Game controls** opens the original menu for rerolls, skips and banishes.
 
-### Items and build plans
+### See what worked and plan another run
 
 <p align="center">
-  <a href="shots/items.png"><img src="shots/items.png" width="385" alt="The Aegis weapon entry and Plan 1"></a>
-  <a href="shots/plan.png"><img src="shots/plan.png" width="385" alt="Equipped Firestaff with base stats and Add to plan"></a>
+  <a href="shots/results.png"><img src="shots/results.png" width="380" alt="The results screen with Firestaff damage below"></a>
+  <a href="shots/timeline.png"><img src="shots/timeline.png" width="380" alt="The run timeline lists pickups and encounters in order"></a>
 </p>
-<p align="center"><em>Look up equipment from the title screen or inspect what you have equipped mid-run.</em></p>
+<p align="center"><em>See which weapon dealt the most damage and when you picked it up.</em></p>
 
-Save three favorite builds. Open **Items**, choose a weapon, tome or item and tap **Add to plan**. Check the plan during a run to see which pieces you still need. Saving a plan leaves your equipment unchanged.
+**Runs** remembers your last 20 runs. Compare two attempts with the same hero or open **Timeline** to see what you had when the boss appeared.
 
-### Pause and settings
+From the title screen, open [**Items**](shots/items.png) to browse weapons, tomes and items. Save up to three combinations you want to try. During your next run, check the list to see what you still need.
 
-<p align="center">
-  <a href="shots/pause.png"><img src="shots/pause.png" width="385" alt="Six pause actions and Inventory, Thor and Suspend shortcuts"></a>
-  <a href="shots/level.png"><img src="shots/level.png" width="385" alt="Three upgrade offers on the lower panel"></a>
-</p>
-<p align="center"><em>The pause menu and upgrade offers use separate lower-screen layouts.</em></p>
+## Play on the AYN Thor
 
-The upper screen keeps the action, inventory and stats visible. Press **X** while paused to inspect equipment or **Y** for power modes, brightness and vibration. If the lower map becomes unavailable, the original minimap returns above.
+You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
 
-### Results and run history
+[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1)
 
-<p align="center">
-  <a href="shots/results.png"><img src="shots/results.png" width="385" alt="End-of-run results with Firestaff damage details"></a>
-  <a href="shots/timeline.png"><img src="shots/timeline.png" width="385" alt="Fox upgrade and boss timeline for Green Forest"></a>
-</p>
-<p align="center"><em>Review weapon damage after a fight and see when each upgrade appeared.</em></p>
-
-**Runs** keeps the latest 20 local snapshots. Compare runs by hero, stage and tier, or open **Timeline** to follow a build from the starting weapon to the last recorded event. A snapshot cannot reload the world after an app restart.
-
-## Controls
-
-| Action | Thor controls |
-| --- | --- |
-| Pause or resume | **Start** or the pause button on the map |
-| Focus the lower controls | **Select**, then use the D-pad or stick |
-| Confirm or go back | **A** or **B** while the lower panel has focus |
-| Change zoom or adjust a slider | **L / R** or use the touchscreen |
-| Inspect inventory | **Start → X** |
-| Choose a power preset | **Start → Y** |
-| Place or clear a pin | Tap a location, then tap the pin to remove it |
-| Recenter the map | Double-tap to follow. Tap the player marker to reset zoom. |
-
-[Read the player guide](GUIDE.md) for more on remapping, brightness, quests, saves and Suspend.
-
-## What you'll need
-
-- An AYN Thor for the tested dual-screen layout. The APK targets ARM64 Android 8 or newer. Other devices have not been verified for this layout.
-- Your own compatible [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). Leave space for both the import and the prepared game data.
-- For local import, a ZIP of up to 1 GiB. See the [game data instructions](GUIDE.md#installation) if your ZIP is larger.
-
-## Saves and known limits
-
-**Back up before updating or syncing.** Local snapshots, game saves and Steam Cloud serve different purposes. The app can hold an upload when part of your progress is stored separately. Check [saves and recovery](GUIDE.md#saves-and-recovery) before resolving a conflict.
-
-Dense swarms can fall below the target frame rate. Suspend relies on Android keeping the game alive. See [hardware measurements](NOTES.md#power-test) and [troubleshooting](GUIDE.md#troubleshooting).
-
-## Past update additions
-
-- Live touch map, boss health, landmark distances and six-stop routes.
-- Quest tracking, side-by-side upgrades, item guide and three build plans.
-- Six-button pause menu, adaptive swarm resolution and local run comparisons.
-
-[Full release history](https://github.com/Maddex712/OpenBonkDS/releases) · [Build notes and paired captures](NOTES.md)
-
-## Source and build information
-
-This repository hosts the project page, guides, paired captures and release downloads. The dual-screen Android source is not included. The signed APK uses package <code>dev.thor.openbonk</code> and reports the upstream version <code>0.1.45-beta</code>. The release tag identifies the DS revision. [Upstream OpenBonk source](https://github.com/martin2844/OpenBonk) and [build information](https://github.com/martin2844/OpenBonk/blob/main/docs/BUILD_QUICKSTART.md) describe the base project.
-
-## Credits
-
-- [Maddex712](https://github.com/Maddex712) — OpenBonkDS integration, lower-screen features and testing on the AYN Thor.
-- [martin2844 and OpenBonk contributors](https://github.com/martin2844/OpenBonk) — native Android launcher and runtime.
-- [Megabonk](https://store.steampowered.com/app/3405340/Megabonk/) — original game, artwork and interface assets.
-- [WiiDS](https://github.com/Maddex712/WiiDS) — dual-screen layout and interaction conventions.
-
-## Legal
-
-OpenBonkDS is an unofficial fan project, independent of the original developers. The APK includes game-derived interface artwork, icons and a font. You supply your own Steam game data. No player profiles, Steam archives or signing keys are included. See the [upstream attribution notes](https://github.com/martin2844/OpenBonk#privacy-and-attribution) for component provenance and licensing limitations.
+OpenBonkDS is an unofficial dual-screen adaptation by [Maddex712](https://github.com/Maddex712), based on [OpenBonk](https://github.com/martin2844/OpenBonk) by martin2844 and contributors. The original game and artwork belong to their creators.

@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Explore OpenBonkDS, the dual-screen Android build of OpenBonk for AYN Thor. See the live touch map, compare power modes and download the Android beta.">
+  <meta name="description" content="Play Megabonk on both screens of the AYN Thor. Fight above, plan a route on the touchscreen and compare upgrades as you level up.">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>OpenBonkDS • Dual-screen OpenBonk for AYN Thor</title>
+  <title>OpenBonkDS • Megabonk on two screens for AYN Thor</title>
   <link rel="icon" href="shots/icon.png">
   <link rel="stylesheet" href="page.css">
   <script defer src="tour.js"></script>
 </head>
 <body>
-  <a class="skip" href="#tour">Skip to the captures</a>
+  <a class="skip" href="#tour">Skip to the screenshots</a>
   <header>
     <div class="wrap bar">
       <a class="name" href="#tour"><img src="shots/icon.png" width="32" height="32" alt="">OpenBonkDS</a>
       <nav aria-label="Sections">
-        <a href="#power">Power</a>
+        <a href="#screens">Screens</a>
         <a href="#guide">Controls</a>
         <a href="https://github.com/Maddex712/OpenBonkDS">GitHub ↗</a>
       </nav>
@@ -27,35 +27,35 @@
   <main>
     <section class="wrap tour" id="tour" aria-labelledby="heading">
       <div class="intro">
-        <p class="overline"><span class="gem"></span> AYN Thor <span> / </span> Native Android</p>
+        <p class="overline"><span class="gem"></span> AYN Thor <span> / </span> Megabonk</p>
         <h1 id="heading">OpenBonk<span>DS</span></h1>
-        <p>Fight on the top screen. Track chests, plan a route and compare builds on the touchscreen.</p>
+        <p>Survive waves of enemies in Megabonk. Dodge the crowd on the top screen while your weapons fire automatically. Follow the map and choose upgrades on the touchscreen.</p>
         <div class="actions">
           <a class="install" href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS.apk">Download APK <span aria-hidden="true">↓</span></a>
-          <a class="version" href="https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1">v0.1.45-ds.1 · Release notes ↗</a>
+          <a class="version" href="https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1">View on GitHub ↗</a>
         </div>
-        <p class="needs">Requires a Steam copy of Megabonk. <a href="#notes">Setup guide</a></p>
+        <p class="needs">Requires a Steam copy of Megabonk. <a href="https://github.com/Maddex712/OpenBonkDS/blob/main/GUIDE.md">Setup guide</a></p>
       </div>
-      <div class="choices" role="group" aria-label="Select a paired capture">
+      <div class="choices" role="group" aria-label="Select a scene">
         <a href="shots/forest.png" data-image="forest" aria-current="true">
           <img width="62" height="54" src="shots/forest-lower.png" alt="Green Forest">
           <span><strong>Green Forest</strong><small>The blue arrow follows the direction your character faces, even when you turn the camera.</small></span>
         </a>
         <a href="shots/route.png" data-image="route">
           <img width="62" height="54" src="shots/route-lower.png" alt="Route planner">
-          <span><strong>Route planner</strong><small>Plan up to six stops. Here the closest chest costs 30 gold and sits 52 m away.</small></span>
+          <span><strong>Route planner</strong><small>Tap a chest to see its price and distance. Add up to six stops on your way to the boss.</small></span>
         </a>
         <a href="shots/items.png" data-image="items">
           <img width="62" height="54" src="shots/items-lower.png" alt="Item guide">
-          <span><strong>Item guide</strong><small>Aegis blocks attacks and sends out shockwaves. Add it to one of three favorite builds.</small></span>
+          <span><strong>Item guide</strong><small>Browse weapons, tomes and items on the lower screen before you start a run. Save three combinations to try.</small></span>
         </a>
         <a href="shots/pause.png" data-image="pause">
           <img width="62" height="54" src="shots/pause-lower.png" alt="Pause menu">
-          <span><strong>Pause menu</strong><small>Keep inventory and stats in sight while you adjust the display, change your controls or resume play.</small></span>
+          <span><strong>Pause menu</strong><small>The pause buttons move below your character. Your gear and stats stay visible on the top screen.</small></span>
         </a>
-        <a href="shots/quick.png" data-image="quick">
-          <img width="62" height="54" src="shots/quick-lower.png" alt="Thor controls">
-          <span><strong>Thor controls</strong><small>Press Start, then Y to choose Quality, Balanced, Eco 60 or Battery.</small></span>
+        <a href="shots/level.png" data-image="level">
+          <img width="62" height="54" src="shots/level-lower.png" alt="Level up">
+          <span><strong>Level up</strong><small>Check your gear above while you choose between a new weapon and a boost to your stats below.</small></span>
         </a>
       </div>
       <figure>
@@ -71,75 +71,50 @@
           <button class="zoom" hidden><span aria-hidden="true">↗</span> Enlarge</button>
         </figcaption>
       </figure>
-      <noscript>Open a thumbnail to view the capture. See the full collection in NOTES.md.</noscript>
+      <noscript>Choose a thumbnail to see both screens together.</noscript>
+    </section>
+    <section class="wrap gallery" id="screens" aria-labelledby="screens-title">
+      <p class="overline"><span class="gem"></span> One screen vs. two</p>
+      <h2 id="screens-title">What moves to the touchscreen?</h2>
+      <div class="comparison">
+        <div>
+          <h3>Single screen</h3>
+          <p>The minimap sits in the corner of the fight. When you pause, the menu opens between your inventory and your stats.</p>
+          <div><a href="shots/single-pause.png"><img loading="lazy" width="1920" height="1080" src="shots/single-pause.png" alt="Original pause menu over the center of the game"></a>
+          <p class="aside">When you level up, the original game puts the choices over the fight. On the Thor, the choices move below so you can check your gear as you decide.</p></div>
+        </div>
+        <div>
+          <h3>OpenBonkDS</h3>
+          <p>The minimap expands to fill the touchscreen. Pause and it turns into a touch menu, leaving the scene, gear and stats visible above.</p>
+          <a href="shots/pause.png"><img loading="lazy" width="1920" height="2160" src="shots/pause.png" alt="OpenBonkDS with pause controls on the lower screen"></a>
+        </div>
+      </div>
     </section>
     <section class="wrap gallery" id="play" aria-labelledby="play-title">
-      <p class="overline"><span class="gem"></span> From spawn to results</p>
-      <h2 id="play-title">Inside a run</h2>
-      <div class="pairs"><a href="shots/boss.png"><img loading="lazy" src="shots/boss.png" width="1920" height="2160" alt="Lil Bark health bar above the map"><h3>Track the boss</h3><p>The map pulls back to keep nearby landmarks in sight.</p></a><a href="shots/compare.png"><img loading="lazy" src="shots/compare.png" width="1920" height="2160" alt="Cooldown Tome compared with Lightning Staff"><h3>Compare offers</h3><p>Read two upgrades side by side before you choose one.</p></a><a href="shots/plan.png"><img loading="lazy" src="shots/plan.png" width="1920" height="2160" alt="Firestaff base stats and Add to plan"><h3>Plan your build</h3><p>Inspect your gear and add it to one of three saved plans.</p></a><a href="shots/timeline.png"><img loading="lazy" src="shots/timeline.png" width="1920" height="2160" alt="A list of upgrade times and boss events"><h3>Review your run</h3><p>Follow each pickup and boss encounter on the timeline.</p></a></div>
-    </section>
-    <section class="wrap details" id="power" aria-labelledby="power-title">
-      <div>
-        <p class="overline"><span class="gem"></span> Green Forest test</p>
-        <h2 id="power-title">Power modes</h2>
-        <p>Press <b>Start → Y</b> in a run. Balanced kept the original frame rate in our test. Battery drew <b>31% less power</b> with a 30 FPS cap.</p>
-        <a class="more" href="https://github.com/Maddex712/OpenBonkDS/blob/main/NOTES.md#power-test">How we tested ↗</a>
-      </div>
-      <div class="bench">
-        <div class="sample"><strong>Previous settings</strong><small>59.92 FPS</small><b>6.94 W</b></div>
-        <div class="sample balanced"><strong>Balanced</strong><small>59.92 FPS</small><b>6.61 W</b></div>
-        <div class="sample battery"><strong>Battery</strong><small>29.96 FPS</small><b>4.77 W</b></div>
-        <p>Whole-device averages from short, stationary tests at full brightness. Combat continued during sampling. Actual play time varies.</p>
-        <p><b>Eco 60</b> ran at 59.91 FPS at 720p. We measured frame rate only for this mode. <b>Quality</b> keeps the original settings.</p>
-      </div>
+      <p class="overline"><span class="gem"></span> How to play</p>
+      <h2 id="play-title">A run in Green Forest</h2>
+      <p class="story">Pick a character and weave through the swarm. Defeated enemies drop experience that lets you level up. Spend gold on chests, find the boss portal and see how far your combination of weapons and upgrades can take you.</p>
+      <div class="pairs"><a href="shots/route.png"><img loading="lazy" src="shots/route.png" width="1920" height="2160" alt="Two chests marked 52 and 55 metres away"><h3>Pick a route</h3><p>Both chests cost 30 gold. Check the map to see which one is closer to the portal.</p></a><a href="shots/compare.png"><img loading="lazy" src="shots/compare.png" width="1920" height="2160" alt="Cooldown Tome next to Lightning Staff"><h3>Choose an upgrade</h3><p>Make your current weapon fire faster or add a lightning attack? Compare both choices below while you check your stats above.</p></a><a href="shots/boss.png"><img loading="lazy" src="shots/boss.png" width="1920" height="2160" alt="Lil Bark’s health above the map"><h3>Face the boss</h3><p>The map pulls back and the boss’s health appears above it. Watch the boss wind up an attack on the top screen.</p></a><a href="shots/timeline.png"><img loading="lazy" src="shots/timeline.png" width="1920" height="2160" alt="Fox’s weapons and encounters in order"><h3>Look back</h3><p>When did you pick up the Lightning Staff? Check the timeline, then compare damage across your last 20 runs.</p></a></div>
     </section>
     <section class="wrap details" id="guide" aria-labelledby="controls">
       <div>
-        <p class="overline"><span class="gem"></span> Field guide</p>
-        <h2 id="controls">Touch and pad</h2>
-        <p>Press <b>Select</b> for lower-screen controls. While paused, press <b>Y</b> for the Thor settings.</p>
+        <p class="overline"><span class="gem"></span> Playing on the Thor</p>
+        <h2 id="controls">Touch or controller</h2>
+        <p>Use the touchscreen directly or press <b>Select</b> to control it with the D-pad. Press <b>A</b> to choose and <b>B</b> to go back.</p>
+        <a class="more" href="https://github.com/Maddex712/OpenBonkDS/blob/main/GUIDE.md">Player guide ↗</a>
       </div>
       <dl>
-        <div><dt>Move the map</dt><dd>Drag to pan. Double-tap to follow your character again.</dd></div>
-        <div><dt>Change scale</dt><dd>Pinch the map or tap <b>+</b> and <b>−</b> to zoom.</dd></div>
-        <div><dt>Plan a route</dt><dd>Pin a location, then tap <b>Add stop</b>. <b>Shortest route</b> uses straight-line distances between stops.</dd></div>
-        <div><dt>Compare upgrades</dt><dd>Tap <b>Compare</b>, select two offers, then return to the list to pick one.</dd></div>
-        <div><dt>Save a build</dt><dd>Browse weapons, tomes and items under <b>Items</b>. Choose <b>Add to plan</b> to save your pick.</dd></div>
+        <div><dt>Explore the map</dt><dd>Drag to look ahead and pinch to zoom. Double-tap to follow your character again.</dd></div>
+        <div><dt>Mark a stop</dt><dd>Tap a landmark, open <b>Route</b> and choose <b>Add stop</b>.</dd></div>
+        <div><dt>Compare upgrades</dt><dd>Choose <b>Compare</b> and select two offers. Return to the list to take one.</dd></div>
+        <div><dt>Check your gear</dt><dd>Press <b>Start</b>, then <b>X</b> to inspect your equipment. Use <b>Add to plan</b> to remember an item for a future run.</dd></div>
+        <div><dt>Use one screen</dt><dd>If the lower map becomes unavailable, the original minimap returns to the top screen.</dd></div>
       </dl>
-    </section>
-    <section class="wrap details" id="notes" aria-labelledby="build">
-      <div>
-        <p class="overline"><span class="gem"></span> Android ARM64</p>
-        <h2 id="build">Install on Thor</h2>
-        <p>OpenBonkDS is an unofficial build based on <a href="https://github.com/martin2844/OpenBonk">OpenBonk 0.1.45-beta</a>. You need your own compatible Steam copy of Megabonk.</p>
-      </div>
-      <div class="notes">
-        <h3>Two displays, one run</h3>
-        <p>The top display is 1920 × 1080. The 1240 × 1080 touchscreen fits a square map and a strip of controls. If the lower map becomes unavailable, the original minimap returns above.</p>
-        <h3>First launch</h3>
-        <p>Open <a href="https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1">the signed APK</a> on the Thor. Use Steam in the launcher or choose <b>Megabonk game files ZIP</b>. Your ZIP needs the <b>Megabonk_Data</b> folder at its root and must fit within 1 GiB. Wait for <b>Data ready</b> and press <b>Play</b>.</p>
-        <h3>Updating OpenBonkDS</h3>
-        <p>Export your profile first. Install over your existing copy and reopen the launcher. If Android reports a signature conflict, keep your current app and data.</p>
-        <h3>Compare your runs</h3>
-        <p><b>Runs</b> keeps 20 local snapshots. Compare damage by hero, stage and tier, then check the timeline for upgrades and bosses. Snapshots are read-only. Suspend works while Android keeps the game process alive.</p>
-      </div>
-    </section>
-    <section class="wrap details" id="help" aria-labelledby="help-title">
-      <div><p class="overline"><span class="gem"></span> Player guide</p>
-        <h2 id="help-title">Common questions</h2>
-        <a class="more" href="https://github.com/Maddex712/OpenBonkDS/blob/main/GUIDE.md">Setup and troubleshooting ↗</a>
-      </div>
-      <div>
-        <details><summary>How do I reopen the launcher?</summary><p>Tap the cover as soon as the app opens to catch the launcher before automatic play.</p></details>
-        <details><summary>Can I continue after restarting?</summary><p>Suspend works while Android keeps the game process alive. Restarting ends the run. Look in Runs for a read-only summary.</p></details>
-        <details><summary>Why is Steam upload paused?</summary><p>Some progress can be stored separately on Android. Keep an independent backup before resolving a conflict. <a href="https://github.com/Maddex712/OpenBonkDS/blob/main/GUIDE.md#saves-and-recovery">Read the recovery guide.</a></p></details>
-        <details><summary>Why did the map move back up?</summary><p>The original minimap returns when the lower map is unavailable. Check that the second display is active and reopen the map.</p></details>
-      </div>
     </section>
   </main>
   <footer class="wrap">
     <p>Independent project based on <a href="https://github.com/martin2844/OpenBonk">OpenBonk</a>. Megabonk belongs to its creators.</p>
-    <a href="#tour">Back to the captures ↑</a>
+    <a href="#tour">Back to the screenshots ↑</a>
   </footer>
   <dialog aria-labelledby="viewer-title">
     <div class="viewbar"><strong id="viewer-title">Green Forest</strong><button class="close" autofocus>Close ×</button></div>

@@ -17,9 +17,9 @@ const shots = {
     "The paused run with inventory on the left and character stats on the right.",
     "Six pause controls, with shortcuts for Inventory, Thor settings and Suspend below."
   ],
-  quick: [
-    "A paused Green Forest run with inventory and character stats.",
-    "Battery selected beside Quality, Balanced and Eco 60. The display reads 30 FPS, 720p and 15 Hz map."
+  level: [
+    "The fight pauses with the player’s inventory and stats visible.",
+    "Bone, Evasion Tome and Size Tome appear as upgrade choices."
   ]
 };
 

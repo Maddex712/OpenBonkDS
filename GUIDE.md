@@ -1,6 +1,6 @@
 # OpenBonkDS player guide
 
-[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Hardware tests](NOTES.md#power-test)
+[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
 
 ## Installation
 
@@ -22,15 +22,13 @@ Open **Steam** in the launcher and select **Sign in with Steam**. Use the owning
 
 End the current run first. Open the launcher by tapping the cover immediately after launch. Use **Export profile** and keep a copy outside the app. Install the new OpenBonkDS APK over the existing app. Open the launcher again before playing. If an update fails, keep the installed app and its data until you've checked the package and signature.
 
-The DS release tag is **v0.1.45-ds.1**. Android shows the base version **0.1.45-beta**, code **47**. Use [SHA256SUMS.txt](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/SHA256SUMS.txt) to identify the exact download. In Windows PowerShell run <code>Get-FileHash .\OpenBonkDS.apk -Algorithm SHA256</code> from the download folder.
-
 ## Your first run
 
 ### Navigate Green Forest
 
 Tap a visible chest and check the distance. Open **Route → Add stop**. Repeat for a second chest, then use **Shortest route**. **Next stop** changes your current target and **Remove** drops the selected entry. A route can have six stops. Changing stages clears the map pins.
 
-The blue arrow follows your character. Rotate the camera independently to look around. Drag the map to see farther away, pinch or tap **+ / −** to change scale, and double-tap to return to follow mode. During boss encounters automatic zoom can pull back two steps. The map respects discovered landmarks.
+The blue arrow points in the direction your character faces, even when you turn the camera. Rotate the camera independently to look around. Drag the map to see farther away, pinch or tap **+ / −** to change scale, and double-tap to return to follow mode. During boss encounters automatic zoom can pull back two steps. The map respects discovered landmarks.
 
 [See the route planner](shots/route.png) · [Boss map](shots/boss.png) · [Marker filters](shots/markers-lower.png)
 
@@ -40,13 +38,13 @@ When the offers appear, wait through the game's opening input delay. Tap **Compa
 
 ### Inspect and plan equipment
 
-Press **Start → X** to inspect a weapon, tome or item. Inspecting leaves the build untouched. At the title open **Items**, choose a plan and use **Add to plan**. You have three lists. A shared stat means the weapon has a matching upgrade modifier. Actual damage also depends on the rest of the build and the encounter.
+Press **Start → X** to inspect a weapon, tome or item. Inspecting leaves the build untouched. At the title open **Items**, choose a plan and use **Add to plan**. You have three lists. Check the plan during a run to see which pieces you’re missing.
 
 ### Follow your run
 
 Open **Run** from the map for **Gear**, **Damage** and **Buffs**. Open **Quests** to review progress and tracked goals. In-game quest status and Steam achievement history are separate. The Android quest log does not submit Steam unlocks.
 
-After play, **Runs** lists the most recent 20 local snapshots, including unfinished runs. Select a run and open **Compare** or **Timeline**. Personal bests use retained records for the same hero, map, tier and challenge. A boss in the timeline shows that it was present. The record cannot identify which enemy landed the final hit.
+After play, **Runs** lists the most recent 20 local snapshots, including unfinished runs. Select a run and open **Compare** or **Timeline**. Personal bests use retained records for the same hero, map, tier and challenge.
 
 [Upgrade comparison](shots/compare.png) · [Item guide](shots/items.png) · [Run timeline](shots/timeline.png)
 
@@ -61,9 +59,9 @@ Press **Start → Y** for Thor controls. Tap the light readout to return to syst
 | Your selected resolution | Quality | Preserves the game's rendering settings |
 | Adaptive resolution | Balanced | Reduces upper resolution in sustained slowdowns and limits map motion to 30 Hz |
 | Smooth motion at 720p | Eco 60 | Targets 60 FPS with a 20 Hz map |
-| Lower measured power | Battery | Limits gameplay to 720p and 30 FPS, with a 15 Hz map |
+| Lower power use | Battery | Limits gameplay to 720p and 30 FPS, with a 15 Hz map |
 
-These are upper limits. A lower game setting still applies. The map reuses stationary frames to avoid extra work. See [measurements and test limits](NOTES.md#power-test) before comparing devices.
+Your own lower frame rate or resolution settings still apply.
 
 ## Saves and recovery
 
@@ -91,4 +89,4 @@ The launcher can pause uploads when the Android profile keeps some claims separa
 | Large waves slow down | Try Balanced or Eco 60. Dense combat can still fall below 60 FPS. |
 | A run is missing after an update | Check **Runs** for a summary. A terminated process cannot resume its world. |
 
-[Report a problem](https://github.com/Maddex712/OpenBonkDS/issues/new) with the DS release tag, device, preset, and steps to reproduce. Check screenshots for personal information first. Keep game archives, profiles and sign-in details private.
+[Report a problem](https://github.com/Maddex712/OpenBonkDS/issues/new) with your device, power mode and what happened as you played. Check screenshots for personal information first. Keep game archives, profiles and sign-in details private.
