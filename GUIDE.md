@@ -1,10 +1,10 @@
 # OpenBonkDS player guide
 
-[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
+[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.2) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
 
 ## Installation
 
-Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS.apk) from the release. Open it on the Thor using the package installer. The DS build has its own app icon and package. Look for **OpenBonkDS** if you also use the original OpenBonk.
+Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.2/OpenBonkDS.apk) from the release. Open it on the Thor using the package installer. The DS build has its own app icon and package. Look for **OpenBonkDS** if you also use the original OpenBonk.
 
 ### Option 1 — Import from a computer
 
@@ -20,9 +20,13 @@ Open **Steam** in the launcher and select **Sign in with Steam**. Use the owning
 
 ### Updating
 
-End the current run first. Open the launcher by tapping the cover immediately after launch. Use **Export profile** and keep a copy outside the app. Install the new OpenBonkDS APK over the existing app. Open the launcher again before playing. If an update fails, keep the installed app and its data until you've checked the package and signature.
+Tap the launch cover and choose **Game → Save profile → DS updates** to compare your version with the latest GitHub release. **Releases** opens the download page. The check leaves your installed app alone.
+
+End the current run before installing an update. Open the launcher by tapping the cover immediately after launch. Use **Export profile** and keep a copy outside the app. Install the new OpenBonkDS APK over the existing app. Open the launcher again before playing. If an update fails, keep the installed app and its data until you've checked the package and signature.
 
 ## Using the lower screen
+
+Choose a character, stage and unlocked tier below, then tap **Start run**. Chest rewards, shrine choices and merchant purchases appear on the touchscreen. Check the price before tapping a merchant item.
 
 ### Map and route planner
 
@@ -30,11 +34,15 @@ Tap a visible chest and check the distance. Open **Route → Add stop**. Repeat 
 
 The blue arrow points in the direction your character faces, even when you turn the camera. Drag the map to see farther away, pinch or tap **+ / −** to change scale, and double-tap to return to follow mode. During boss encounters automatic zoom can pull back two steps. The map respects discovered landmarks.
 
+Open **Route → Markers** to adjust pin size or target the nearest known landmark. Follow the gold arrow when the target is offscreen. **Auto-clear** drops visited chests, shrines and altars after their markers disappear nearby. You can turn it off to keep those stops.
+
+With **Select** focused on the map, pan using the right stick. Press **X** to mark the crosshair, **Y** to open the route, **L3** to recenter or **R3** to move to the next stop.
+
 [See the route planner](shots/route.png) · [Boss map](shots/boss.png) · [Marker filters](shots/markers-lower.png)
 
 ### Upgrade comparison
 
-When the offers appear, wait through the game's opening input delay. Tap **Compare**, choose two offers and read the changes. Select **Back to offers** and tap the upgrade you want. Open **Game controls** for original tooltips, rerolls, banishes and skips. Chests and shrines can continue to use the original controls on the upper screen.
+Wait for the offers to settle, then tap **Compare**. Select two offers to see their effects alongside equipped levels and matching stats. Tap **Take** under a card to choose it or **Back to offers** for the full list. The game determines which tools are available. Check whether a card says **Take**, **Buy** or **Banish** before tapping it.
 
 ### Inspect and plan equipment
 
@@ -44,7 +52,7 @@ Press **Start → X** to inspect a weapon, tome or item. Inspecting leaves the b
 
 Open **Run** from the map for **Gear**, **Damage** and **Buffs**. Open **Quests** to review progress and tracked goals. In-game quest status and Steam achievement history are separate. The Android quest log does not submit Steam unlocks.
 
-After play, **Runs** lists the most recent 20 local snapshots, including unfinished runs. Select a run and open **Compare** or **Timeline**. Personal bests use retained records for the same hero, map, tier and challenge.
+After play, **Runs** lists the most recent 20 local snapshots, including unfinished runs. Select a run and open **Compare** or **Timeline**. Choose **Pin run** to keep up to eight favorites after they leave that list. **Records** tracks bests for the same hero, map, tier and challenge, plus totals across runs tracked on this device. Older runs that had already dropped out of the list before this update cannot be counted.
 
 [Upgrade comparison](shots/compare.png) · [Item guide](shots/items.png) · [Run timeline](shots/timeline.png)
 
@@ -72,6 +80,14 @@ Your own lower frame rate or resolution settings still apply.
 | Runs | Equipment, damage and timeline snapshots | Read-only history |
 | Suspend | A paused game in the current Android process | Restarting, updating or Android reclaiming memory ends the run |
 
+### Restoring a local backup
+
+1. Tap the launch cover and export your current profile to a safe location. Turn off Steam Cloud in the launcher.
+2. Under **Game → Save profile → Thor backups**, choose a snapshot by date and time. Confirm **Queue restore**. The app checks the archive and backs up your current profile before queuing it.
+3. Choose **Play** offline. The selected snapshot replaces your local progress on this launch. Check your progress before turning sync back on.
+
+### Steam Cloud
+
 Before using Steam Cloud, back up progress on both devices. If the launcher presents a conflict, check both timestamps and choose the copy you actually want. A more recent save can contain less progress. A download can replace local progress.
 
 The launcher can pause uploads when the Android profile keeps some claims separately. If you see that warning, keep the local profile and its companion data together. Avoid overwriting your PC save with a partial profile. Export before making changes and keep the original backups until you have checked the result.
@@ -85,6 +101,7 @@ The launcher can pause uploads when the Android profile keeps some claims separa
 | The upper minimap returned | This is the single-screen fallback. Check that the lower display is active, then reopen the map. |
 | I cannot move the lower selection | Press **Select** to move focus. Press **B** to return. |
 | An upgrade tap does nothing | Wait for the offer animation to finish, then choose it once. Use **Game controls** for the original interface. |
+| Only the lower screen gets dim | Auto-dim is on by default. A tap or button press wakes the screen. Press **Start → Y → Lower screen** and tap **Dim after 60s** to switch it to **Auto-dim off**. |
 | The title drops to 30 FPS | Balanced and Eco 60 reduce idle rendering. Touch or use the pad to wake it. Battery also limits active play. |
 | Large waves slow down | Try Balanced or Eco 60. Dense combat can still fall below 60 FPS. |
 | A run is missing after an update | Check **Runs** for a summary. A terminated process cannot resume its world. |

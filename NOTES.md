@@ -15,6 +15,20 @@ Pick a scene to see both screens together, or open either screen for a closer lo
 | [End of a run](shots/results.png) | [Results and quests](shots/results-upper.png) | [Firestaff damage](shots/results-lower.png) |
 | [Thor settings](shots/quick.png) | [Inventory and stats](shots/quick-upper.png) | [Power and brightness](shots/quick-lower.png) |
 
+## New touchscreen controls
+
+<p align="center">
+  <a href="shots/chest.png"><img src="shots/chest.png" width="380" alt="Golden Glove chest choices"></a>
+  <a href="shots/merchant.png"><img src="shots/merchant.png" width="380" alt="Three items with prices and effects"></a>
+</p>
+<p align="center"><em>Chest rewards and merchant purchases on the lower screen.</em></p>
+
+<p align="center">
+  <a href="shots/direction.png"><img src="shots/direction.png" width="380" alt="An arrow points toward a distant altar"></a>
+  <a href="shots/records.png"><img src="shots/records.png" width="380" alt="Personal bests and total runs"></a>
+</p>
+<p align="center"><em>Track a target during a run, then check personal bests from the title screen.</em></p>
+
 ## One screen and two screens
 
 <p align="center">

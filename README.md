@@ -10,7 +10,7 @@
   <a href="https://github.com/Maddex712/OpenBonkDS/releases/latest"><img src="https://img.shields.io/github/v/release/Maddex712/OpenBonkDS?include_prereleases&amp;label=Release" alt="Release"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS.apk"><img src="https://img.shields.io/badge/Download-OpenBonkDS_APK-008CFF?style=for-the-badge" alt="Download signed OpenBonkDS APK"></a>
+  <a href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.2/OpenBonkDS.apk"><img src="https://img.shields.io/badge/Download-OpenBonkDS_APK-008CFF?style=for-the-badge" alt="Download signed OpenBonkDS APK"></a>
   <a href="https://maddex712.github.io/OpenBonkDS/"><img src="https://img.shields.io/badge/Explore-Both_Screens-14745c?style=for-the-badge" alt="Interactive screenshot tour"></a>
 </p>
 
@@ -18,15 +18,21 @@
   <a href="#what-changes-with-two-screens">Single screen vs. OpenBonkDS</a> · <a href="#touchscreen-features">Touchscreen features</a> · <a href="GUIDE.md">Setup and controls</a>
 </p>
 
-**OpenBonkDS moves the minimap out of the corner and onto the Thor’s touchscreen.** You can pan across the map, zoom out and pin a route while the top screen keeps showing the fight.
+## [What’s new in v0.1.45-ds.2](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.2)
 
-When you level up, the touchscreen switches from the map to your upgrade choices. Your inventory and stats stay visible above while you compare two offers below. Pick one and the map returns.
+**You can take an upgrade straight from the comparison screen.** Your current gear and stats stay on top while the touchscreen shows what each choice would change. Tap **Take** under either card and the live map comes back.
 
 <p align="center">
-  <a href="shots/forest.png"><img src="shots/forest.png" width="380" alt="Fox entering Green Forest with a live map below"></a>
-  <a href="shots/compare.png"><img src="shots/compare.png" width="380" alt="Cooldown Tome and Lightning Staff side by side below the paused fight"></a>
+  <a href="shots/compare.png"><img src="shots/compare.png" width="380" alt="Evasion Tome and Firestaff with stat changes and a Take button under each offer"></a>
+  <a href="shots/direction.png"><img src="shots/direction.png" width="380" alt="A gold arrow points toward a boss altar 210 metres away"></a>
 </p>
-<p align="center"><em>Live map on the left. Side-by-side upgrade comparison on the right.</em></p>
+<p align="center"><em>Pick an upgrade on the left. Follow an offscreen target on the right.</em></p>
+
+- **Touch controls** now cover character and stage selection, chest rewards, shrine choices and merchant purchases.
+- **Route → Markers** lets you pin the nearest known chest, shrine or boss altar. A gold arrow points toward your target when it’s beyond the map edge.
+- **Runs → Records** shows personal bests for your hero and stage. Pin up to eight favorites to keep them beyond the last 20 runs.
+- **Sleep and resume** brings the pause controls back to the lower screen when you wake the Thor during a run.
+- **Thor backups** and **DS updates** are in the launcher under **Save profile**. [Check for updates or restore a backup](GUIDE.md#updating).
 
 ## What changes with two screens?
 
@@ -43,9 +49,21 @@ When you level up, the touchscreen switches from the map to your upgrade choices
 
 Prefer the controller? Press **Select** to move focus to the touchscreen, then use the D-pad and **A**. Press **B** to go back. On the pause menu, **X** opens your inventory and **Y** opens the Thor’s power, brightness and vibration settings.
 
-Chests and shrines still use the original controls on the top screen. If the lower map becomes unavailable, the corner minimap returns.
+If the lower display becomes unavailable, the corner minimap returns to the top screen.
 
 ## Touchscreen features
+
+### From character select to the first chest
+
+Choose your character on the touchscreen, cycle through available stages and tiers, then tap **Start run**. The lower screen goes dark during the opening flyover. Once you’re in control, it becomes your map.
+
+<p align="center">
+  <a href="shots/chest.png"><img src="shots/chest.png" width="380" alt="Golden Glove chest reward with Take and Banish below"></a>
+  <a href="shots/merchant.png"><img src="shots/merchant.png" width="380" alt="Merchant inventory with gold prices, item effects and Compare"></a>
+</p>
+<p align="center"><em>Take a chest reward or compare prices at the merchant without covering the action.</em></p>
+
+When you reach a shrine, tap your choice below. At a merchant, check the cost and effect of each item before buying. **Game UI** opens the original interface where available.
 
 ### Live map and six-stop routes
 
@@ -59,6 +77,10 @@ The blue arrow tracks your character’s facing even when you swing the camera a
 
 Tap a landmark and choose **Route → Add stop**. You can pin up to six stops, switch targets or let **Shortest route** sort them by straight-line distance. Pins clear when you change stages.
 
+Under [**Route → Markers**](shots/markers-lower.png), change pin size or enable **Auto-clear** to drop a nearby chest, shrine or altar from the route after its marker disappears. Manual waypoints stay put.
+
+Press **Select** to focus the map. Pan with the right stick, press **X** to mark the crosshair or **Y** to open **Route**. Click the left stick to recenter or the right stick to advance to the next stop.
+
 ### Upgrade comparisons and equipment details
 
 <p align="center">
@@ -67,7 +89,7 @@ Tap a landmark and choose **Route → Add stop**. You can pin up to six stops, s
 </p>
 <p align="center"><em>Level-up choices and the equipment inspector on the lower screen.</em></p>
 
-Tap **Compare** to see two upgrades together. Return to the list to make your pick, or open **Game controls** for the original reroll, skip and banish options.
+Tap **Compare** and choose two offers. For example, the Firestaff in the [comparison above](shots/compare.png) goes from 1 to 2.4 projectiles, a gain of 1.4. The Evasion Tome adds 10 percentage points of evasion. Tap **Take** under your pick or **Back to offers** to see the full list. Reroll, skip and banish appear when the game makes them available.
 
 Open **Run** from the map to switch between **Gear**, **Damage** and **Buffs**. You can inspect a weapon’s stats below while the top screen stays on your character.
 
@@ -81,12 +103,18 @@ Open **Run** from the map to switch between **Gear**, **Damage** and **Buffs**. 
 
 From the title screen, open [**Items**](shots/items.png) on the touchscreen to save up to three equipment lists. Check a list mid-run to see which weapons, tomes and items you’re missing.
 
-**Runs** keeps your last 20 runs on the Thor. Compare two attempts or open **Timeline** to see which upgrades you had when each boss appeared.
+Open **Runs** on the title screen to compare your last 20 attempts. **Timeline** shows which upgrades you had when each boss appeared. Select **Pin run** to keep an attempt in **Favorites**.
+
+[**Records**](shots/records.png) tracks kills and damage for the same character, stage, tier and challenge. Below those bests you’ll see total runs, wins, time played, kills and damage across your tracked runs on this Thor.
+
+### Lower screen brightness
+
+The touchscreen dims after a minute without detected input. To keep it bright, press **Start → Y → Lower screen** and tap **Dim after 60s** until it reads **Auto-dim off**. The setting carries over to your next run.
 
 ## Play on the AYN Thor
 
-You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
+You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.2/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
 
-[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1)
+[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.2)
 
 OpenBonkDS is an unofficial dual-screen adaptation by [Maddex712](https://github.com/Maddex712), based on [OpenBonk](https://github.com/martin2844/OpenBonk) by martin2844 and contributors. The original game and artwork belong to their creators.
