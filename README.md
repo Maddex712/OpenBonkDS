@@ -1,38 +1,36 @@
 # OpenBonkDS
 
-**December 20, 2026 · Private preview for AYN Thor**
+**December 20, 2026 · Private work in progress for AYN Thor**
 
-OpenBonkDS puts OpenBonk’s fight on the upper display and gives the map, upgrades and run stats a touchscreen of their own. The latest tested build adds adaptive rendering for large crowds and a **Last run** recap you can open after the game closes.
+OpenBonkDS keeps combat on the upper display and puts a live map and inventory tools on the touchscreen. The latest build lets you plan a route through **six stops**, save **three favorite builds** and compare your **last 20 runs**.
 
-| Green Forest | Run results |
+| Route planner | Item guide |
 | :---: | :---: |
-| [![Fox entering Green Forest above the map with chests and shrines](shots/forest.png)](shots/forest.png) | [![Damage and quest results above Firestaff details on the touchscreen](shots/results.png)](shots/results.png) |
-| The arrow follows your character’s facing. | Inspect your gear alongside the final damage totals. |
+| [![Fox in Green Forest above a route with two chests at 52 and 55 metres](shots/route.png)](shots/route.png) | [![Megabonk title screen above the weapon list and Aegis stats](shots/items.png)](shots/items.png) |
+| Both chests cost 30 gold. The first is 52 m away. | Inspect Aegis and add it to a favorite build. |
 
-These are paired screenshots from test runs on an AYN Thor. Open [index.html](index.html) locally for the interactive gallery, or [browse all five captures](NOTES.md#paired-captures) here.
+These paired screenshots come from offline tests on an AYN Thor. [Browse the captures](NOTES.md#paired-captures) or open [index.html](index.html) locally for the interactive tour.
 
-## Try the lower screen
+## What to try
 
-| During play | What to do |
+| Goal | Controls |
 | --- | --- |
-| Find a landmark | Drag to pan, pinch to zoom and double-tap to resume following. Tap a marker to check its distance. |
-| Compare upgrades | Select **Compare**, highlight two choices, then return to the offers to choose one. |
-| Check a build | Open **Run** to inspect gear, damage and buffs. |
-| Track a quest | Open **Quest log** and tap a quest to track it. The run continues in the background. |
-| Manage busy fights | Choose **Auto** or **Fixed** under **Run → Layout → Swarm resolution**. Auto can lower the upper resolution while keeping the map sharp. |
+| Plan a route | Pin a location, then choose **Add stop**. **Shortest route** orders the stops by straight-line distance. Terrain can change the best path. |
+| Explore the map | Drag to pan, pinch to zoom and double-tap to follow your character again. The blue arrow tracks the character’s facing. |
+| Save a build | From **Items**, browse weapons, tomes and items. Choose **Add to plan** and check what’s missing from the current build. |
+| Use the controller | Press **Select** to move focus to the lower controls. While paused, press **Y** for **Quality**, **Balanced** or **Battery**, plus brightness and touch vibration. |
+| Compare runs | Open **Runs** for damage and comparisons by hero, stage and tier. **Timeline** shows when you picked up upgrades and encountered bosses. |
 
-## Progress and availability
+## Run history and availability
 
-**Last run** is a read-only record. **Suspend** depends on Android keeping the game process alive. A recap cannot reload the world after the process ends.
+The 20 local run snapshots are read-only. **Suspend** can resume a paused game while Android keeps its process alive. A snapshot cannot reload a world after a restart.
 
-OpenBonkDS holds Steam uploads when separate local progress would be left behind. Steam history is a local reference. The Android build does not submit Steam achievements.
-
-This private preview documents an Android build based on OpenBonk 0.1.45-beta. It contains screenshots and a static site. Game files, extracted artwork, installers, profiles and backups stay outside this folder.
+This project documents a private Android build based on OpenBonk 0.1.45-beta. It includes a static site and screenshots. Game files, extracted artwork, installers, profiles and backups stay outside the repository.
 
 ## Past update additions
 
-- Touchscreen map with waypoint distances and enemy warnings.
-- Six-button pause menu, gear inspection and upgrade comparisons.
-- Quest tracking and a breakdown of damage by weapon.
+- Touchscreen map with landmark distances and enemy warnings.
+- Six-button pause menu, quest tracking and upgrade comparisons.
+- Adaptive rendering in crowded fights and damage totals by weapon.
 
 [Full private build notes and paired captures](NOTES.md)

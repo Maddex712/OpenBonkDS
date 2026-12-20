@@ -2,38 +2,52 @@
 
 [Project overview](README.md)
 
-## December 20, 2026
+## December 20, 2026 · Private work in progress
 
-This preview covers the private OpenBonk 0.1.45-beta adaptation tested on the AYN Thor. The screenshots show different moments across several test runs. The results shown here come from a disposable test profile.
+OpenBonkDS adapts OpenBonk 0.1.45-beta for the two displays on the AYN Thor. The new images come from offline test runs. They show the interface at several points in development.
 
-### Adaptive rendering
+### A route for up to six stops
 
-**Auto** adjusts the upper render size when frame times stay high in large crowds. In one controlled test, the game requested 1600 × 900 and then 1280 × 720. Pausing restored 1920 × 1080. **Fixed** keeps the requested size. The map uses an independent 1080 × 1080 view on the 1240 × 1080 lower panel.
+Mark a location and choose **Add stop**. **Shortest route** checks possible orders from your position using straight lines between stops. It does not account for cliffs or other obstacles. In the [two-chest example](shots/route.png), the highlighted chest is 52 m away and costs 30 gold. Use **Next stop** to switch targets or **Remove** to drop the selected stop.
 
-The upper display averaged **58.47 FPS** over 194.5 seconds in that test, including **56.47 FPS** over 70.3 seconds sampled at 300 or more enemies. The test used a protected character and accelerated combat. These figures measure upper display presentation. Gear, enemies and combat varied between runs, so this sample cannot establish how much faster Auto is than Fixed.
+### Three build plans
 
-### Run recap and suspend
+Open **Items** to browse weapons, tomes and items. Selecting a weapon shows its description and stats. In the [Aegis example](shots/items.png), the shield blocks incoming attacks and sends out shockwaves. **Add to plan** saves it to the active plan. Switch between three plans and check what’s missing as the run develops.
 
-After a test run, closing the process and relaunching preserved a read-only record with gear and damage. **Last run** opens the saved record from the title. **Suspend** can return to a paused task while Android keeps that process alive. The active world cannot be restored after a restart.
+### Quick controls
 
-### Steam and local progress
+Press **Select** for lower-screen focus. While paused, **Y** opens the Thor controls. Change the brightness, toggle touch vibration or select a preset.
 
-The Steam tab reads a local snapshot of the desktop client’s unlock history. Game quests have their own completion and claim states. OpenBonkDS checks progress before a cloud upload and holds the transfer when it would omit claims stored separately on the handheld. Keep all local progress files together. Two-way compatibility is still limited.
+| Preset | Behavior |
+| --- | --- |
+| Quality | Keeps the game resolution fixed. |
+| Balanced | Allows adaptive resolution during swarms. |
+| Battery | Limits the upper render to 720p and halves the map update rate. |
 
-### Earlier changes
+### Local history
 
-- **Map** — Zoom, pan, recenter, measure distances and highlight nearby landmarks. The original upper minimap returns if the lower map disappears.
-- **Combat** — Inspect gear, compare two upgrades and browse damage by weapon. Enemy density and nearby warnings are optional.
-- **Menus** — Access the six pause actions on the lower screen. Track quests at the title or from a run.
+**Runs** keeps up to 20 local snapshots. Compare damage and results by hero, stage and tier. **Timeline** shows upgrades and boss encounters as the game observes them. These records cannot restore a live world. **Suspend** relies on Android keeping the game process alive.
 
 ## Paired captures
 
-Each row links the two displays from the same scene. Open the [interactive tour](index.html) locally to switch both together.
+Each row links the two displays from one scene. Open the [interactive tour](index.html) locally to switch both together.
 
 | Scene | Upper display | Lower display |
 | --- | --- | --- |
-| Green Forest | [Stage entrance](shots/forest-upper.png) | [Live map](shots/forest-lower.png) |
+| Route planner | [Swarm warning](shots/route-upper.png) | [Two chests](shots/route-lower.png) |
+| Item guide | [Title screen](shots/items-upper.png) | [Aegis and Plan 1](shots/items-lower.png) |
+| Pause menu | [Paused combat](shots/pause-upper.png) | [Six pause actions](shots/pause-lower.png) |
+| Thor controls | [Inventory and stats](shots/quick-upper.png) | [Balanced preset](shots/quick-lower.png) |
+
+## Earlier build
+
+The upper display measures 1920 × 1080. The 1240 × 1080 lower panel fits a square map and a strip of controls. If the lower map disappears, the original minimap returns on top.
+
+An earlier controlled test with adaptive resolution averaged 58.47 FPS on the upper display over 194.5 seconds. During 70.3 seconds sampled at 300 or more enemies, the upper display averaged 56.47 FPS. This test used a protected character and accelerated combat. These measurements predate the new presets and cannot predict performance for every run.
+
+| Scene | Upper display | Lower display |
+| --- | --- | --- |
+| [Green Forest](shots/forest.png) | [Stage entrance](shots/forest-upper.png) | [Live map](shots/forest-lower.png) |
 | Map markers | [Forest path](shots/markers-upper.png) | [Distances and filters](shots/markers-lower.png) |
 | Level up | [Lil Bark fight](shots/level-upper.png) | [Upgrade offers](shots/level-lower.png) |
-| Pause menu | [Inventory and stats](shots/pause-upper.png) | [Pause actions](shots/pause-lower.png) |
-| Run results | [Summary and quests](shots/results-upper.png) | [Firestaff details](shots/results-lower.png) |
+| [Run results](shots/results.png) | [Summary and quests](shots/results-upper.png) | [Firestaff details](shots/results-lower.png) |

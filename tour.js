@@ -5,21 +5,21 @@ const shots = {
     "Fox enters Green Forest on the upper screen.",
     "A blue arrow, chests, landmarks and zoom controls on the touch map."
   ],
-  markers: [
-    "Fox faces a path through Green Forest.",
-    "The map menu lists landmarks and distances, with chests and shrines highlighted."
+  route: [
+    "Fox in Green Forest with a final swarm warning.",
+    "The route planner lists two chests costing 30 gold each, at 52 and 55 metres."
   ],
-  level: [
-    "White dogs surround Fox during a fight with Lil Bark.",
-    "Upgrade offers for Bone, Evasion Tome and Size Tome, with Compare above."
+  items: [
+    "The Megabonk title screen.",
+    "Weapons list with Aegis highlighted and its stats beside Add to plan."
   ],
   pause: [
     "The paused run with inventory on the left and character stats on the right.",
-    "Six pause controls, with shortcuts for Inventory and Suspend below."
+    "Six pause controls, with shortcuts for Inventory, Thor settings and Suspend below."
   ],
-  results: [
-    "Results for Fox with the damage breakdown, summary and quest unlocks.",
-    "Firestaff details beside a list of gear from the run."
+  quick: [
+    "The Lil Bark fight paused in Green Forest.",
+    "Balanced preset selected beside Quality and Battery, with light and vibration controls."
   ]
 };
 
