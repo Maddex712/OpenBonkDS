@@ -1,4 +1,4 @@
-<p align="center"><img src="shots/icon.png" width="108" alt="Megabonk app icon"></p>
+<p align="center"><img src="shots/icon.png" width="108" alt="OpenBonkDS app icon"></p>
 
 <h1 align="center">OpenBonkDS</h1>
 
