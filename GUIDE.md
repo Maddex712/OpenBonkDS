@@ -22,17 +22,17 @@ Open **Steam** in the launcher and select **Sign in with Steam**. Use the owning
 
 End the current run first. Open the launcher by tapping the cover immediately after launch. Use **Export profile** and keep a copy outside the app. Install the new OpenBonkDS APK over the existing app. Open the launcher again before playing. If an update fails, keep the installed app and its data until you've checked the package and signature.
 
-## Your first run
+## Using the lower screen
 
-### Navigate Green Forest
+### Map and route planner
 
 Tap a visible chest and check the distance. Open **Route → Add stop**. Repeat for a second chest, then use **Shortest route**. **Next stop** changes your current target and **Remove** drops the selected entry. A route can have six stops. Changing stages clears the map pins.
 
-The blue arrow points in the direction your character faces, even when you turn the camera. Rotate the camera independently to look around. Drag the map to see farther away, pinch or tap **+ / −** to change scale, and double-tap to return to follow mode. During boss encounters automatic zoom can pull back two steps. The map respects discovered landmarks.
+The blue arrow points in the direction your character faces, even when you turn the camera. Drag the map to see farther away, pinch or tap **+ / −** to change scale, and double-tap to return to follow mode. During boss encounters automatic zoom can pull back two steps. The map respects discovered landmarks.
 
 [See the route planner](shots/route.png) · [Boss map](shots/boss.png) · [Marker filters](shots/markers-lower.png)
 
-### Choose an upgrade
+### Upgrade comparison
 
 When the offers appear, wait through the game's opening input delay. Tap **Compare**, choose two offers and read the changes. Select **Back to offers** and tap the upgrade you want. Open **Game controls** for original tooltips, rerolls, banishes and skips. Chests and shrines can continue to use the original controls on the upper screen.
 
@@ -40,7 +40,7 @@ When the offers appear, wait through the game's opening input delay. Tap **Compa
 
 Press **Start → X** to inspect a weapon, tome or item. Inspecting leaves the build untouched. At the title open **Items**, choose a plan and use **Add to plan**. You have three lists. Check the plan during a run to see which pieces you’re missing.
 
-### Follow your run
+### Live stats and run history
 
 Open **Run** from the map for **Gear**, **Damage** and **Buffs**. Open **Quests** to review progress and tracked goals. In-game quest status and Steam achievement history are separate. The Android quest log does not submit Steam unlocks.
 

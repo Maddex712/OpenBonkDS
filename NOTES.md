@@ -1,4 +1,4 @@
-# Megabonk on two screens
+# OpenBonkDS screen layouts
 
 [Back to OpenBonkDS](README.md) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/)
 

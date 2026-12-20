@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Play Megabonk on both screens of the AYN Thor. Fight above, plan a route on the touchscreen and compare upgrades as you level up.">
+  <meta name="description" content="OpenBonkDS moves the map, upgrade comparisons and pause controls to the AYN Thor’s touchscreen. See the single-screen and dual-screen layouts side by side.">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>OpenBonkDS • Megabonk on two screens for AYN Thor</title>
+  <title>OpenBonkDS • Dual-screen OpenBonk for AYN Thor</title>
   <link rel="icon" href="shots/icon.png">
   <link rel="stylesheet" href="page.css">
   <script defer src="tour.js"></script>
@@ -27,9 +27,9 @@
   <main>
     <section class="wrap tour" id="tour" aria-labelledby="heading">
       <div class="intro">
-        <p class="overline"><span class="gem"></span> AYN Thor <span> / </span> Megabonk</p>
+        <p class="overline"><span class="gem"></span> AYN Thor <span> / </span> Dual-screen OpenBonk</p>
         <h1 id="heading">OpenBonk<span>DS</span></h1>
-        <p>Survive waves of enemies in Megabonk. Dodge the crowd on the top screen while your weapons fire automatically. Follow the map and choose upgrades on the touchscreen.</p>
+        <p>OpenBonkDS moves the minimap onto the Thor’s touchscreen. When you level up, compare two upgrades below while your gear and stats stay visible above.</p>
         <div class="actions">
           <a class="install" href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS.apk">Download APK <span aria-hidden="true">↓</span></a>
           <a class="version" href="https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1">View on GitHub ↗</a>
@@ -38,12 +38,12 @@
       </div>
       <div class="choices" role="group" aria-label="Select a scene">
         <a href="shots/forest.png" data-image="forest" aria-current="true">
-          <img width="62" height="54" src="shots/forest-lower.png" alt="Green Forest">
-          <span><strong>Green Forest</strong><small>The blue arrow follows the direction your character faces, even when you turn the camera.</small></span>
+          <img width="62" height="54" src="shots/forest-lower.png" alt="Live map">
+          <span><strong>Live map</strong><small>The blue arrow follows the direction your character faces, even when you turn the camera.</small></span>
         </a>
         <a href="shots/route.png" data-image="route">
           <img width="62" height="54" src="shots/route-lower.png" alt="Route planner">
-          <span><strong>Route planner</strong><small>Tap a chest to see its price and distance. Add up to six stops on your way to the boss.</small></span>
+          <span><strong>Route planner</strong><small>Tap a chest to see its price and distance. Pin up to six stops and switch targets from the map.</small></span>
         </a>
         <a href="shots/items.png" data-image="items">
           <img width="62" height="54" src="shots/items-lower.png" alt="Item guide">
@@ -55,19 +55,19 @@
         </a>
         <a href="shots/level.png" data-image="level">
           <img width="62" height="54" src="shots/level-lower.png" alt="Level up">
-          <span><strong>Level up</strong><small>Check your gear above while you choose between a new weapon and a boost to your stats below.</small></span>
+          <span><strong>Level up</strong><small>Tap Compare to inspect two offers side by side. Pick an upgrade and the touchscreen returns to the map.</small></span>
         </a>
       </div>
       <figure>
         <div class="stage">
-          <a class="capture" href="shots/forest.png" aria-label="Enlarge Green Forest capture">
+          <a class="capture" href="shots/forest.png" aria-label="Enlarge live map">
             <img id="upper" src="shots/forest-upper.png" alt="Fox enters Green Forest on the upper screen." width="1920" height="1080" fetchpriority="high">
             <span class="hinge" aria-hidden="true"></span>
             <img id="lower" src="shots/forest-lower.png" alt="A blue arrow, chests, landmarks and zoom controls on the touch map." width="1240" height="1080">
           </a>
         </div>
         <figcaption>
-          <span aria-live="polite" id="caption"><b>01 / 05</b> Green Forest</span>
+          <span aria-live="polite" id="caption"><b>01 / 05</b> Live map</span>
           <button class="zoom" hidden><span aria-hidden="true">↗</span> Enlarge</button>
         </figcaption>
       </figure>
@@ -81,7 +81,7 @@
           <h3>Single screen</h3>
           <p>The minimap sits in the corner of the fight. When you pause, the menu opens between your inventory and your stats.</p>
           <div><a href="shots/single-pause.png"><img loading="lazy" width="1920" height="1080" src="shots/single-pause.png" alt="Original pause menu over the center of the game"></a>
-          <p class="aside">When you level up, the original game puts the choices over the fight. On the Thor, the choices move below so you can check your gear as you decide.</p></div>
+          <p class="aside">On the Thor, the six pause buttons sit below the game. Press X to inspect your inventory or Y to adjust power, brightness and vibration.</p></div>
         </div>
         <div>
           <h3>OpenBonkDS</h3>
@@ -91,10 +91,10 @@
       </div>
     </section>
     <section class="wrap gallery" id="play" aria-labelledby="play-title">
-      <p class="overline"><span class="gem"></span> How to play</p>
-      <h2 id="play-title">A run in Green Forest</h2>
-      <p class="story">Pick a character and weave through the swarm. Defeated enemies drop experience that lets you level up. Spend gold on chests, find the boss portal and see how far your combination of weapons and upgrades can take you.</p>
-      <div class="pairs"><a href="shots/route.png"><img loading="lazy" src="shots/route.png" width="1920" height="2160" alt="Two chests marked 52 and 55 metres away"><h3>Pick a route</h3><p>Both chests cost 30 gold. Check the map to see which one is closer to the portal.</p></a><a href="shots/compare.png"><img loading="lazy" src="shots/compare.png" width="1920" height="2160" alt="Cooldown Tome next to Lightning Staff"><h3>Choose an upgrade</h3><p>Make your current weapon fire faster or add a lightning attack? Compare both choices below while you check your stats above.</p></a><a href="shots/boss.png"><img loading="lazy" src="shots/boss.png" width="1920" height="2160" alt="Lil Bark’s health above the map"><h3>Face the boss</h3><p>The map pulls back and the boss’s health appears above it. Watch the boss wind up an attack on the top screen.</p></a><a href="shots/timeline.png"><img loading="lazy" src="shots/timeline.png" width="1920" height="2160" alt="Fox’s weapons and encounters in order"><h3>Look back</h3><p>When did you pick up the Lightning Staff? Check the timeline, then compare damage across your last 20 runs.</p></a></div>
+      <p class="overline"><span class="gem"></span> OpenBonkDS features</p>
+      <h2 id="play-title">Beyond the minimap</h2>
+      <p class="story">Open <b>Run</b> on the touchscreen to check your gear, damage and buffs. From the title screen, use <b>Items</b> to save three equipment lists and see what you’re missing on your next run.</p>
+      <div class="pairs"><a href="shots/route.png"><img loading="lazy" src="shots/route.png" width="1920" height="2160" alt="Two chests marked 52 and 55 metres away"><h3>Six-stop routes</h3><p>Switch targets on the map or sort your pins by straight-line distance. Pins clear when you change stages.</p></a><a href="shots/compare.png"><img loading="lazy" src="shots/compare.png" width="1920" height="2160" alt="Cooldown Tome next to Lightning Staff"><h3>Upgrade comparison</h3><p>Read both offers together on the touchscreen. The original menu is still available for rerolls, skips and banishes.</p></a><a href="shots/boss.png"><img loading="lazy" src="shots/boss.png" width="1920" height="2160" alt="Lil Bark’s health above the map"><h3>Boss health</h3><p>The map zooms out and the boss’s health bar moves above it, leaving the top screen clear.</p></a><a href="shots/timeline.png"><img loading="lazy" src="shots/timeline.png" width="1920" height="2160" alt="Fox’s weapons and encounters in order"><h3>Run history</h3><p>Compare damage across your last 20 runs. The timeline shows which upgrades you had when each boss appeared.</p></a></div>
     </section>
     <section class="wrap details" id="guide" aria-labelledby="controls">
       <div>
@@ -117,7 +117,7 @@
     <a href="#tour">Back to the screenshots ↑</a>
   </footer>
   <dialog aria-labelledby="viewer-title">
-    <div class="viewbar"><strong id="viewer-title">Green Forest</strong><button class="close" autofocus>Close ×</button></div>
+    <div class="viewbar"><strong id="viewer-title">Live map</strong><button class="close" autofocus>Close ×</button></div>
     <div id="viewport" tabindex="0" role="region" aria-label="Enlarged screens"><div id="pair"></div></div>
   </dialog>
 </body>

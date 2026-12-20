@@ -2,7 +2,7 @@
 
 <h1 align="center">OpenBonkDS</h1>
 
-<p align="center">Megabonk on both screens of the AYN Thor.</p>
+<p align="center">A native dual-screen version of OpenBonk for the AYN Thor.</p>
 
 <p align="center">
   <a href="https://github.com/Maddex712/OpenBonkDS/stargazers"><img src="https://img.shields.io/github/stars/Maddex712/OpenBonkDS?label=Stars&amp;logo=github" alt="Stars"></a>
@@ -15,18 +15,18 @@
 </p>
 
 <p align="center">
-  <a href="#what-changes-with-two-screens">One screen vs. two</a> · <a href="#a-run-in-green-forest">Gameplay</a> · <a href="GUIDE.md">How to play</a>
+  <a href="#what-changes-with-two-screens">Single screen vs. OpenBonkDS</a> · <a href="#touchscreen-features">Touchscreen features</a> · <a href="GUIDE.md">Setup and controls</a>
 </p>
 
-**Megabonk** is a 3D survival game. Pick a character and dodge waves of enemies while your weapons attack automatically. Collect experience to level up, spend gold on chests and find the portal to challenge the boss. Each run gives you a different mix of weapons, tomes and items to work with.
+**OpenBonkDS moves the minimap out of the corner and onto the Thor’s touchscreen.** You can pan across the map, zoom out and pin a route while the top screen keeps showing the fight.
 
-**OpenBonkDS** brings Megabonk to both screens of the AYN Thor. The fight stays on top. The touchscreen follows your character across the map, shows your choices when you level up and lets you look back at your run once it ends.
+When you level up, the touchscreen switches from the map to your upgrade choices. Your inventory and stats stay visible above while you compare two offers below. Pick one and the map returns.
 
 <p align="center">
   <a href="shots/forest.png"><img src="shots/forest.png" width="380" alt="Fox entering Green Forest with a live map below"></a>
   <a href="shots/compare.png"><img src="shots/compare.png" width="380" alt="Cooldown Tome and Lightning Staff side by side below the paused fight"></a>
 </p>
-<p align="center"><em>The lower screen follows you through Green Forest, then switches to your upgrade choices when you level up.</em></p>
+<p align="center"><em>Live map on the left. Side-by-side upgrade comparison on the right.</em></p>
 
 ## What changes with two screens?
 
@@ -41,33 +41,37 @@
 | :---: | :---: |
 | [![The original pause menu between inventory and stats](shots/single-pause.png)](shots/single-pause.png) | [![Paused scene above six touchscreen buttons](shots/pause.png)](shots/pause.png) |
 
-You can tap the lower screen or press **Select** and use the D-pad and **A**. If the lower map becomes unavailable, the minimap returns to the top screen. Chests and shrines still use the original game controls.
+Prefer the controller? Press **Select** to move focus to the touchscreen, then use the D-pad and **A**. Press **B** to go back. On the pause menu, **X** opens your inventory and **Y** opens the Thor’s power, brightness and vibration settings.
 
-## A run in Green Forest
+Chests and shrines still use the original controls on the top screen. If the lower map becomes unavailable, the corner minimap returns.
 
-### Find a chest on the way to the boss
+## Touchscreen features
+
+### Live map and six-stop routes
 
 <p align="center">
   <a href="shots/route.png"><img src="shots/route.png" width="380" alt="The route planner lists chests 52 and 55 metres away"></a>
   <a href="shots/boss.png"><img src="shots/boss.png" width="380" alt="Lil Bark’s health bar above the live map"></a>
 </p>
-<p align="center"><em>Both chests cost 30 gold. Which one is on your way to the portal?</em></p>
+<p align="center"><em>The route planner shows chest prices and distances. During a boss fight, the health bar sits above the map.</em></p>
 
-Tap a chest to check its distance and price. Add up to six stops to a route. **Shortest route** puts them in order by straight-line distance, so you can still take a detour around a cliff or a crowd.
+The blue arrow tracks your character’s facing even when you swing the camera around. Drag to look ahead, pinch to zoom and double-tap to follow your character again.
 
-The blue arrow points where your character faces, even when you turn the camera to look behind you. Drag the map to scout ahead, then double-tap to follow your character again.
+Tap a landmark and choose **Route → Add stop**. You can pin up to six stops, switch targets or let **Shortest route** sort them by straight-line distance. Pins clear when you change stages.
 
-### Decide what to take at the next level
+### Upgrade comparisons and equipment details
 
 <p align="center">
   <a href="shots/level.png"><img src="shots/level.png" width="380" alt="Three upgrade choices below the current inventory and stats"></a>
   <a href="shots/plan.png"><img src="shots/plan.png" width="380" alt="Equipped Firestaff with its damage and projectile count"></a>
 </p>
-<p align="center"><em>Check what you already have before you pick your next upgrade.</em></p>
+<p align="center"><em>Level-up choices and the equipment inspector on the lower screen.</em></p>
 
-Want your Firestaff to fire faster, or would you rather add a second attack? **Compare** lets you put a Cooldown Tome next to a Lightning Staff and read what each one does. Go back to the offers to pick one. **Game controls** opens the original menu for rerolls, skips and banishes.
+Tap **Compare** to see two upgrades together. Return to the list to make your pick, or open **Game controls** for the original reroll, skip and banish options.
 
-### See what worked and plan another run
+Open **Run** from the map to switch between **Gear**, **Damage** and **Buffs**. You can inspect a weapon’s stats below while the top screen stays on your character.
+
+### Three saved builds and a 20-run history
 
 <p align="center">
   <a href="shots/results.png"><img src="shots/results.png" width="380" alt="The results screen with Firestaff damage below"></a>
@@ -75,9 +79,9 @@ Want your Firestaff to fire faster, or would you rather add a second attack? **C
 </p>
 <p align="center"><em>See which weapon dealt the most damage and when you picked it up.</em></p>
 
-**Runs** remembers your last 20 runs. Compare two attempts with the same hero or open **Timeline** to see what you had when the boss appeared.
+From the title screen, open [**Items**](shots/items.png) on the touchscreen to save up to three equipment lists. Check a list mid-run to see which weapons, tomes and items you’re missing.
 
-From the title screen, open [**Items**](shots/items.png) to browse weapons, tomes and items. Save up to three combinations you want to try. During your next run, check the list to see what you still need.
+**Runs** keeps your last 20 runs on the Thor. Compare two attempts or open **Timeline** to see which upgrades you had when each boss appeared.
 
 ## Play on the AYN Thor
 
