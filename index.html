@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A private tour of OpenBonkDS, the dual-screen Android build of OpenBonk for AYN Thor. Explore the map, upgrades and run results in five paired gameplay captures.">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>OpenBonkDS • AYN Thor</title>
+  <link rel="stylesheet" href="page.css">
+  <script defer src="tour.js"></script>
+</head>
+<body>
+  <a class="skip" href="#tour">Skip to the captures</a>
+  <header>
+    <div class="wrap bar">
+      <a class="name" href="#tour"><span class="mark" aria-hidden="true"></span>OpenBonkDS</a>
+      <nav aria-label="Sections">
+        <a href="#guide">Controls</a>
+        <a href="#notes">Build notes</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="wrap tour" id="tour" aria-labelledby="heading">
+      <div class="intro">
+        <p class="overline"><span class="gem"></span> AYN Thor <span> / </span> Native Android</p>
+        <h1 id="heading">OpenBonk<span>DS</span></h1>
+        <p>Keep the fight on top. Use the touchscreen to find a shrine, compare upgrades and see which weapon carried your run.</p>
+      </div>
+      <div class="choices" role="group" aria-label="Select a paired capture">
+        <a href="shots/forest.png" data-image="forest" aria-current="true">
+          <img width="62" height="54" src="shots/forest-lower.png" alt="Green Forest">
+          <span><strong>Green Forest</strong><small>The blue arrow follows the direction your character faces, even when you turn the camera.</small></span>
+        </a>
+        <a href="shots/markers-lower.png" data-image="markers">
+          <img width="62" height="54" src="shots/markers-lower.png" alt="Map markers">
+          <span><strong>Map markers</strong><small>Pick a landmark to pin. Here the closest shrine is 24 m away and the nearest chest is 42 m away.</small></span>
+        </a>
+        <a href="shots/level-lower.png" data-image="level">
+          <img width="62" height="54" src="shots/level-lower.png" alt="Level up">
+          <span><strong>Level up</strong><small>Take Bone for a bouncing attack, or compare two tomes before choosing between evasion and size.</small></span>
+        </a>
+        <a href="shots/pause-lower.png" data-image="pause">
+          <img width="62" height="54" src="shots/pause-lower.png" alt="Pause menu">
+          <span><strong>Pause menu</strong><small>Keep inventory and stats in sight while you adjust the display, change your controls or resume play.</small></span>
+        </a>
+        <a href="shots/results.png" data-image="results">
+          <img width="62" height="54" src="shots/results-lower.png" alt="Results">
+          <span><strong>Run results</strong><small>Firestaff dealt almost twice as much damage as Sword in this run. Tap either weapon to inspect it.</small></span>
+        </a>
+      </div>
+      <figure>
+        <div class="stage">
+          <a class="capture" href="shots/forest.png" aria-label="Enlarge Green Forest capture">
+            <img id="upper" src="shots/forest-upper.png" alt="Fox enters Green Forest on the upper screen." width="1920" height="1080" fetchpriority="high">
+            <span class="hinge" aria-hidden="true"></span>
+            <img id="lower" src="shots/forest-lower.png" alt="A blue arrow, chests, landmarks and zoom controls on the touch map." width="1240" height="1080">
+          </a>
+        </div>
+        <figcaption>
+          <span aria-live="polite" id="caption"><b>01 / 05</b> Green Forest</span>
+          <button class="zoom" hidden><span aria-hidden="true">↗</span> Enlarge</button>
+        </figcaption>
+      </figure>
+      <noscript>Open a thumbnail to view the capture. See the full collection in NOTES.md.</noscript>
+    </section>
+    <section class="wrap details" id="guide" aria-labelledby="controls">
+      <div>
+        <p class="overline"><span class="gem"></span> Field guide</p>
+        <h2 id="controls">Touch controls</h2>
+        <p>During a run, the action continues while you browse the quest log. Pause first if you need a break.</p>
+      </div>
+      <dl>
+        <div><dt>Move the map</dt><dd>Drag to pan. Double-tap to follow your character again.</dd></div>
+        <div><dt>Change scale</dt><dd>Pinch the map or tap <b>+</b> and <b>−</b> to zoom.</dd></div>
+        <div><dt>Measure distance</dt><dd>Tap a visible marker to pin it. Tap the pin again to clear it.</dd></div>
+        <div><dt>Compare upgrades</dt><dd>Tap <b>Compare</b>, select two offers, then return to the list to pick one.</dd></div>
+        <div><dt>Check damage</dt><dd>Open <b>Run → Damage</b> to see how much each weapon contributed.</dd></div>
+      </dl>
+    </section>
+    <section class="wrap details" id="notes" aria-labelledby="build">
+      <div>
+        <p class="overline"><span class="gem"></span> Private preview</p>
+        <h2 id="build">Build notes</h2>
+        <p>OpenBonkDS runs on the AYN Thor using OpenBonk 0.1.45-beta. These screenshots come from test runs on the handheld.</p>
+      </div>
+      <div class="notes">
+        <h3>Two displays, one run</h3>
+        <p>The top display is 1920 × 1080. The 1240 × 1080 touchscreen fits a square map and a strip of controls. If the lower map becomes unavailable, the original minimap returns above.</p>
+        <h3>Large crowds</h3>
+        <p>Auto can lower the upper render resolution during sustained slowdowns. The map keeps its own resolution. Choose Fixed under <b>Run → Layout → Swarm resolution</b> to keep the upper setting unchanged.</p>
+        <h3>Before you close the game</h3>
+        <p><b>Last run</b> is a read-only recap. Suspend can continue the game only while Android keeps its process alive. Steam uploads are held when a transfer would leave separate progress behind.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>Private project preview. No game downloads or extracted assets are included.</p>
+    <a href="#tour">Back to the captures ↑</a>
+  </footer>
+  <dialog aria-labelledby="viewer-title">
+    <div class="viewbar"><strong id="viewer-title">Green Forest</strong><button class="close" autofocus>Close ×</button></div>
+    <div id="viewport" tabindex="0" role="region" aria-label="Enlarged screens"><div id="pair"></div></div>
+  </dialog>
+</body>
+</html>
