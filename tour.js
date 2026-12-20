@@ -18,8 +18,8 @@ const shots = {
     "Six pause controls, with shortcuts for Inventory, Thor settings and Suspend below."
   ],
   quick: [
-    "The Lil Bark fight paused in Green Forest.",
-    "Balanced preset selected beside Quality and Battery, with light and vibration controls."
+    "A paused Green Forest run with inventory and character stats.",
+    "Battery selected beside Quality, Balanced and Eco 60. The display reads 30 FPS, 720p and 15 Hz map."
   ]
 };
 

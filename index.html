@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="A private tour of OpenBonkDS, the dual-screen Android build of OpenBonk for AYN Thor. Explore the route planner, item guide and controller presets in five paired gameplay captures.">
+  <meta name="description" content="Explore OpenBonkDS, the dual-screen Android build of OpenBonk for AYN Thor. See the live touch map, compare power modes and download the Android beta.">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>OpenBonkDS • AYN Thor</title>
+  <title>OpenBonkDS • Dual-screen OpenBonk for AYN Thor</title>
+  <link rel="icon" href="shots/icon.png">
   <link rel="stylesheet" href="page.css">
   <script defer src="tour.js"></script>
 </head>
@@ -15,10 +16,11 @@
   <a class="skip" href="#tour">Skip to the captures</a>
   <header>
     <div class="wrap bar">
-      <a class="name" href="#tour"><span class="mark" aria-hidden="true"></span>OpenBonkDS</a>
+      <a class="name" href="#tour"><img src="shots/icon.png" width="32" height="32" alt="">OpenBonkDS</a>
       <nav aria-label="Sections">
+        <a href="#power">Power</a>
         <a href="#guide">Controls</a>
-        <a href="#notes">Build notes</a>
+        <a href="https://github.com/Maddex712/OpenBonkDS">GitHub ↗</a>
       </nav>
     </div>
   </header>
@@ -27,7 +29,12 @@
       <div class="intro">
         <p class="overline"><span class="gem"></span> AYN Thor <span> / </span> Native Android</p>
         <h1 id="heading">OpenBonk<span>DS</span></h1>
-        <p>Keep the fight on top. Use the touchscreen to plan a route, save builds and compare your last 20 runs.</p>
+        <p>Fight on the top screen. Track chests, plan a route and compare builds on the touchscreen.</p>
+        <div class="actions">
+          <a class="install" href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.1/OpenBonkDS.apk">Download APK <span aria-hidden="true">↓</span></a>
+          <a class="version" href="https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1">v0.1.45-ds.1 · Release notes ↗</a>
+        </div>
+        <p class="needs">Requires a Steam copy of Megabonk. <a href="#notes">Setup guide</a></p>
       </div>
       <div class="choices" role="group" aria-label="Select a paired capture">
         <a href="shots/forest.png" data-image="forest" aria-current="true">
@@ -42,13 +49,13 @@
           <img width="62" height="54" src="shots/items-lower.png" alt="Item guide">
           <span><strong>Item guide</strong><small>Aegis blocks attacks and sends out shockwaves. Add it to one of three favorite builds.</small></span>
         </a>
-        <a href="shots/pause-lower.png" data-image="pause">
+        <a href="shots/pause.png" data-image="pause">
           <img width="62" height="54" src="shots/pause-lower.png" alt="Pause menu">
           <span><strong>Pause menu</strong><small>Keep inventory and stats in sight while you adjust the display, change your controls or resume play.</small></span>
         </a>
-        <a href="shots/quick-lower.png" data-image="quick">
+        <a href="shots/quick.png" data-image="quick">
           <img width="62" height="54" src="shots/quick-lower.png" alt="Thor controls">
-          <span><strong>Thor controls</strong><small>Press Y while paused to choose a preset, adjust brightness or toggle touch vibration.</small></span>
+          <span><strong>Thor controls</strong><small>Press Start, then Y to choose Quality, Balanced, Eco 60 or Battery.</small></span>
         </a>
       </div>
       <figure>
@@ -66,6 +73,26 @@
       </figure>
       <noscript>Open a thumbnail to view the capture. See the full collection in NOTES.md.</noscript>
     </section>
+    <section class="wrap gallery" id="play" aria-labelledby="play-title">
+      <p class="overline"><span class="gem"></span> From spawn to results</p>
+      <h2 id="play-title">Inside a run</h2>
+      <div class="pairs"><a href="shots/boss.png"><img loading="lazy" src="shots/boss.png" width="1920" height="2160" alt="Lil Bark health bar above the map"><h3>Track the boss</h3><p>The map pulls back to keep nearby landmarks in sight.</p></a><a href="shots/compare.png"><img loading="lazy" src="shots/compare.png" width="1920" height="2160" alt="Cooldown Tome compared with Lightning Staff"><h3>Compare offers</h3><p>Read two upgrades side by side before you choose one.</p></a><a href="shots/plan.png"><img loading="lazy" src="shots/plan.png" width="1920" height="2160" alt="Firestaff base stats and Add to plan"><h3>Plan your build</h3><p>Inspect your gear and add it to one of three saved plans.</p></a><a href="shots/timeline.png"><img loading="lazy" src="shots/timeline.png" width="1920" height="2160" alt="A list of upgrade times and boss events"><h3>Review your run</h3><p>Follow each pickup and boss encounter on the timeline.</p></a></div>
+    </section>
+    <section class="wrap details" id="power" aria-labelledby="power-title">
+      <div>
+        <p class="overline"><span class="gem"></span> Green Forest test</p>
+        <h2 id="power-title">Power modes</h2>
+        <p>Press <b>Start → Y</b> in a run. Balanced kept the original frame rate in our test. Battery drew <b>31% less power</b> with a 30 FPS cap.</p>
+        <a class="more" href="https://github.com/Maddex712/OpenBonkDS/blob/main/NOTES.md#power-test">How we tested ↗</a>
+      </div>
+      <div class="bench">
+        <div class="sample"><strong>Previous settings</strong><small>59.92 FPS</small><b>6.94 W</b></div>
+        <div class="sample balanced"><strong>Balanced</strong><small>59.92 FPS</small><b>6.61 W</b></div>
+        <div class="sample battery"><strong>Battery</strong><small>29.96 FPS</small><b>4.77 W</b></div>
+        <p>Whole-device averages from short, stationary tests at full brightness. Combat continued during sampling. Actual play time varies.</p>
+        <p><b>Eco 60</b> ran at 59.91 FPS at 720p. We measured frame rate only for this mode. <b>Quality</b> keeps the original settings.</p>
+      </div>
+    </section>
     <section class="wrap details" id="guide" aria-labelledby="controls">
       <div>
         <p class="overline"><span class="gem"></span> Field guide</p>
@@ -82,22 +109,36 @@
     </section>
     <section class="wrap details" id="notes" aria-labelledby="build">
       <div>
-        <p class="overline"><span class="gem"></span> Private preview</p>
-        <h2 id="build">Build notes</h2>
-        <p>OpenBonkDS runs on the AYN Thor using OpenBonk 0.1.45-beta. This work in progress includes four new offline captures and an earlier Green Forest map view.</p>
+        <p class="overline"><span class="gem"></span> Android ARM64</p>
+        <h2 id="build">Install on Thor</h2>
+        <p>OpenBonkDS is an unofficial build based on <a href="https://github.com/martin2844/OpenBonk">OpenBonk 0.1.45-beta</a>. You need your own compatible Steam copy of Megabonk.</p>
       </div>
       <div class="notes">
         <h3>Two displays, one run</h3>
         <p>The top display is 1920 × 1080. The 1240 × 1080 touchscreen fits a square map and a strip of controls. If the lower map becomes unavailable, the original minimap returns above.</p>
-        <h3>Three presets</h3>
-        <p><b>Quality</b> keeps the resolution fixed. <b>Balanced</b> adapts during swarms. <b>Battery</b> limits the upper render to 720p and halves the map update rate.</p>
+        <h3>First launch</h3>
+        <p>Open <a href="https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1">the signed APK</a> on the Thor. Use Steam in the launcher or choose <b>Megabonk game files ZIP</b>. Your ZIP needs the <b>Megabonk_Data</b> folder at its root and must fit within 1 GiB. Wait for <b>Data ready</b> and press <b>Play</b>.</p>
+        <h3>Updating OpenBonkDS</h3>
+        <p>Export your profile first. Install over your existing copy and reopen the launcher. If Android reports a signature conflict, keep your current app and data.</p>
         <h3>Compare your runs</h3>
         <p><b>Runs</b> keeps 20 local snapshots. Compare damage by hero, stage and tier, then check the timeline for upgrades and bosses. Snapshots are read-only. Suspend works while Android keeps the game process alive.</p>
       </div>
     </section>
+    <section class="wrap details" id="help" aria-labelledby="help-title">
+      <div><p class="overline"><span class="gem"></span> Player guide</p>
+        <h2 id="help-title">Common questions</h2>
+        <a class="more" href="https://github.com/Maddex712/OpenBonkDS/blob/main/GUIDE.md">Setup and troubleshooting ↗</a>
+      </div>
+      <div>
+        <details><summary>How do I reopen the launcher?</summary><p>Tap the cover as soon as the app opens to catch the launcher before automatic play.</p></details>
+        <details><summary>Can I continue after restarting?</summary><p>Suspend works while Android keeps the game process alive. Restarting ends the run. Look in Runs for a read-only summary.</p></details>
+        <details><summary>Why is Steam upload paused?</summary><p>Some progress can be stored separately on Android. Keep an independent backup before resolving a conflict. <a href="https://github.com/Maddex712/OpenBonkDS/blob/main/GUIDE.md#saves-and-recovery">Read the recovery guide.</a></p></details>
+        <details><summary>Why did the map move back up?</summary><p>The original minimap returns when the lower map is unavailable. Check that the second display is active and reopen the map.</p></details>
+      </div>
+    </section>
   </main>
   <footer class="wrap">
-    <p>Private project preview. No game downloads or extracted assets are included.</p>
+    <p>Independent project based on <a href="https://github.com/martin2844/OpenBonk">OpenBonk</a>. Megabonk belongs to its creators.</p>
     <a href="#tour">Back to the captures ↑</a>
   </footer>
   <dialog aria-labelledby="viewer-title">

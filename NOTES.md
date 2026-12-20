@@ -2,7 +2,7 @@
 
 [Project overview](README.md)
 
-## December 20, 2026 · Private work in progress
+## December 20, 2026 · [Power modes for AYN Thor](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.1)
 
 OpenBonkDS adapts OpenBonk 0.1.45-beta for the two displays on the AYN Thor. The new images come from offline test runs. They show the interface at several points in development.
 
@@ -20,24 +20,44 @@ Press **Select** for lower-screen focus. While paused, **Y** opens the Thor cont
 
 | Preset | Behavior |
 | --- | --- |
-| Quality | Keeps the game resolution fixed. |
-| Balanced | Allows adaptive resolution during swarms. |
-| Battery | Limits the upper render to 720p and halves the map update rate. |
+| Quality | Retains the original rendering settings. |
+| Balanced | Adapts during swarms. The map refreshes at up to 30 Hz in motion and about 6 Hz when still. |
+| Eco 60 | Targets 720p gameplay at 60 FPS and a 20 Hz map. |
+| Battery | Caps gameplay at 720p and 30 FPS with a 15 Hz map. |
+
+Lower user limits still apply. In Balanced and Eco 60, idle menus drop to 30 FPS after about two seconds. Input restores the configured rate. The [Thor controls](shots/quick.png) show all four presets. Switching to 720p at the start of Green Forest preserves the [full objective label](shots/eco.png).
+
+### Power test
+
+| Configuration | Average device draw | Median device draw | Upper display |
+| --- | ---: | ---: | ---: |
+| Previous settings | 6.94 W | 6.96 W | 59.92 FPS |
+| Balanced | 6.61 W | 6.47 W | 59.92 FPS |
+| Battery | 4.77 W | 4.72 W | 29.96 FPS |
+
+We measured current and voltage on an unplugged AYN Thor at full brightness with Wi-Fi on. A stationary test character in Green Forest attacked automatically while waves changed. We measured the previous settings, Balanced and Battery, then repeated them in reverse order. We discarded the first four of 20 readings in each window, leaving 32 readings per setting. The 31% reduction compares Battery to the previous settings. These short tests cannot predict play time or the cost of dense swarms.
+
+In a separate idle title test, power fell from 4.74 W to 4.26 W across 24 readings per setting. The power measurements preceded the final menu delay adjustment and the addition of Eco 60. We checked Eco 60 at 59.91 FPS separately without measuring power. Returning to Balanced restored 1080p and 59.91 FPS.
 
 ### Local history
 
 **Runs** keeps up to 20 local snapshots. Compare damage and results by hero, stage and tier. **Timeline** shows upgrades and boss encounters as the game observes them. These records cannot restore a live world. **Suspend** relies on Android keeping the game process alive.
 
+### Dense swarms
+
+An earlier accelerated offline test measured 58.28 FPS across 174 seconds of sampled windows. A later 53.4 seconds with 253–300 enemies averaged 43.34 FPS. Equipment and wave composition changed. These numbers illustrate how heavy fights can dip below the target. The production APK uses the original gameplay speed and spawn behavior.
+
 ## Paired captures
 
-Each row links the two displays from one scene. Open the [interactive tour](index.html) locally to switch both together.
+Each row links the two displays from one scene. Open the [interactive tour](https://maddex712.github.io/OpenBonkDS/) to switch both together.
 
 | Scene | Upper display | Lower display |
 | --- | --- | --- |
 | Route planner | [Swarm warning](shots/route-upper.png) | [Two chests](shots/route-lower.png) |
 | Item guide | [Title screen](shots/items-upper.png) | [Aegis and Plan 1](shots/items-lower.png) |
 | Pause menu | [Paused combat](shots/pause-upper.png) | [Six pause actions](shots/pause-lower.png) |
-| Thor controls | [Inventory and stats](shots/quick-upper.png) | [Balanced preset](shots/quick-lower.png) |
+| Thor controls | [Inventory and stats](shots/quick-upper.png) | [Battery preset](shots/quick-lower.png) |
+| Eco 60 | [720p objective](shots/eco-upper.png) | [Live map](shots/eco-lower.png) |
 
 ## Earlier build
 
