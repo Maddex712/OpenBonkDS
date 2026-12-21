@@ -18,26 +18,13 @@
   <a href="#what-changes-with-two-screens">Single screen vs. OpenBonkDS</a> · <a href="#touchscreen-features">Touchscreen features</a> · <a href="GUIDE.md">Setup and controls</a>
 </p>
 
-## [What’s new in v0.1.45-ds.3](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.3)
-
-**The lower screen now stays bright by default.** You can study the map or weigh two upgrades for more than a minute without having to tap the screen to brighten it.
-
-If you’ve already chosen an auto-dim setting, OpenBonkDS remembers it. To change it, open **Start → Y → Lower screen**. [See how the toggle works](#lower-screen-brightness).
+## Map and upgrade choices
 
 <p align="center">
   <a href="shots/compare.png"><img src="shots/compare.png" width="380" alt="Evasion Tome and Firestaff with stat changes and a Take button under each offer"></a>
   <a href="shots/direction.png"><img src="shots/direction.png" width="380" alt="A gold arrow points toward a boss altar 210 metres away"></a>
 </p>
 <p align="center"><em>Compare two upgrades while your gear stays visible above, or follow the gold arrow to an offscreen target.</em></p>
-
-### On the Thor’s lower screen
-
-- **Compare** shows stat changes side by side. Tap **Take** under either upgrade to choose it and return to the map.
-- **Touch controls** cover character and stage selection, chest rewards, shrine choices and merchant purchases.
-- **Route → Markers** lets you pin the nearest known chest, shrine or boss altar. A gold arrow points toward your target when it’s beyond the map edge.
-- **Runs → Records** shows personal bests for your hero and stage. Pin up to eight favorites to keep them beyond the last 20 runs.
-- **Pause controls** return to the lower screen when you wake the Thor during a run.
-- **Thor backups** and **DS updates** are in the launcher under **Save profile**. [Check for updates or restore a backup](GUIDE.md#updating).
 
 ## What changes with two screens?
 
@@ -82,7 +69,7 @@ The blue arrow tracks your character’s facing even when you swing the camera a
 
 Tap a landmark and choose **Route → Add stop**. You can pin up to six stops, switch targets or let **Shortest route** sort them by straight-line distance. Pins clear when you change stages.
 
-Under [**Route → Markers**](shots/markers-lower.png), change pin size or enable **Auto-clear** to drop a nearby chest, shrine or altar from the route after its marker disappears. Manual waypoints stay put.
+Under [**Route → Markers**](shots/markers-lower.png), pin a nearby chest, shrine or boss altar. A gold arrow points toward an offscreen target. **Auto-clear** removes a stop when its marker disappears. Manual waypoints stay put.
 
 Press **Select** to focus the map. Pan with the right stick, press **X** to mark the crosshair or **Y** to open **Route**. Click the left stick to recenter or the right stick to advance to the next stop.
 
@@ -94,7 +81,7 @@ Press **Select** to focus the map. Pan with the right stick, press **X** to mark
 </p>
 <p align="center"><em>Level-up choices and the equipment inspector on the lower screen.</em></p>
 
-Tap **Compare** and choose two offers. For example, the Firestaff in the [comparison above](shots/compare.png) goes from 1 to 2.4 projectiles, a gain of 1.4. The Evasion Tome adds 10 percentage points of evasion. Tap **Take** under your pick or **Back to offers** to see the full list. Reroll, skip and banish appear when the game makes them available.
+Tap **Compare** and choose two offers. Check how each affects your stats, then tap **Take** under your pick or **Back to offers** to see all choices. Reroll, skip and banish appear when available.
 
 Open **Run** from the map to switch between **Gear**, **Damage** and **Buffs**. You can inspect a weapon’s stats below while the top screen stays on your character.
 
@@ -108,7 +95,7 @@ Open **Run** from the map to switch between **Gear**, **Damage** and **Buffs**. 
 
 From the title screen, open [**Items**](shots/items.png) on the touchscreen to save up to three equipment lists. Check a list mid-run to see which weapons, tomes and items you’re missing.
 
-Open **Runs** on the title screen to compare your last 20 attempts. **Timeline** shows which upgrades you had when each boss appeared. Select **Pin run** to keep an attempt in **Favorites**.
+Open **Runs** on the title screen to compare your last 20 attempts. **Timeline** shows which upgrades you had when each boss appeared. Use **Pin run** to keep up to eight favorites.
 
 [**Records**](shots/records.png) tracks kills and damage for the same character, stage, tier and challenge. Below those bests you’ll see total runs, wins, time played, kills and damage across your tracked runs on this Thor.
 
@@ -126,5 +113,7 @@ This setting affects only OpenBonkDS. The Thor’s system brightness stays the s
 You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.3/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
 
 [Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.3)
+
+Open **Game → Save profile** in the launcher for **DS updates** and **Thor backups**. [Update or restore a backup](GUIDE.md#updating).
 
 OpenBonkDS is an unofficial dual-screen adaptation by [Maddex712](https://github.com/Maddex712), based on [OpenBonk](https://github.com/martin2844/OpenBonk) by martin2844 and contributors. The original game and artwork belong to their creators.
