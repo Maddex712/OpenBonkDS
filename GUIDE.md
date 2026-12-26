@@ -1,10 +1,10 @@
 # OpenBonkDS player guide
 
-[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.3) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
+[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.4) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
 
 ## Installation
 
-Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.3/OpenBonkDS.apk) from the release. Open it on the Thor using the package installer. The DS build has its own app icon and package. Look for **OpenBonkDS** if you also use the original OpenBonk.
+Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.4/OpenBonkDS.apk) from the release. Open it on the Thor using the package installer. The DS build has its own app icon and package. Look for **OpenBonkDS** if you also use the original OpenBonk.
 
 ### Option 1 — Import from a computer
 
@@ -58,7 +58,7 @@ After play, **Runs** lists the most recent 20 local snapshots, including unfinis
 
 ## Controls and display
 
-Press **Select** to focus the lower screen. Move with the D-pad or stick, press **A** to confirm and **B** to back out. **L / R** adjusts a slider or zoom. Use **Controls → Remap** to swap button pairs. Use **Game UI** for the game's full settings.
+Pause and reward menus take controller focus automatically. Move with the D-pad or stick and press **A** to confirm. **B** backs out of most menus. On upgrade offers it cancels Banish or highlights Skip for you to confirm. Press **Select** during play to switch to the lower map controls. **L / R** adjusts a slider or zoom. Use **Controls → Remap** to swap button pairs. Use **Game UI** for the game's full settings.
 
 Press **Start → Y** for Thor controls. Tap the light readout to return to system brightness. App brightness affects the game windows. Touch vibration follows Android feedback settings. **Lower screen** adjusts tool placement, orientation and auto-dim.
 
@@ -101,7 +101,7 @@ The launcher can pause uploads when the Android profile keeps some claims separa
 | The game starts before I can change settings | Tap the cover as soon as it appears to enter the launcher. |
 | Import rejects my ZIP | Check the root folder, the 1 GiB limit and the game version. See the [upstream import errors](https://github.com/martin2844/OpenBonk/blob/main/docs/INSTALL_ERRORS.md). |
 | The upper minimap returned | This is the single-screen fallback. Check that the lower display is active, then reopen the map. |
-| I cannot move the lower selection | Press **Select** to move focus. Press **B** to return. |
+| I cannot move the lower selection | Center the stick if you held it while a menu opened. During play, press **Select** to switch to the map controls. |
 | An upgrade tap does nothing | Wait for the offer animation to finish, then choose it once. Use **Game controls** for the original interface. |
 | Only the lower screen gets dim | Open **Start → Y → Lower screen**. If the button reads **Dim after 60s**, tap it once so it reads **Auto-dim off**. |
 | The title drops to 30 FPS | Balanced and Eco 60 reduce idle rendering. Touch or use the pad to wake it. Battery also limits active play. |

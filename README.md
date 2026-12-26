@@ -10,7 +10,7 @@
   <a href="https://github.com/Maddex712/OpenBonkDS/releases/latest"><img src="https://img.shields.io/github/v/release/Maddex712/OpenBonkDS?include_prereleases&amp;label=Release" alt="Release"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.3/OpenBonkDS.apk"><img src="https://img.shields.io/badge/Download-OpenBonkDS_APK-008CFF?style=for-the-badge" alt="Download signed OpenBonkDS APK"></a>
+  <a href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.4/OpenBonkDS.apk"><img src="https://img.shields.io/badge/Download-OpenBonkDS_APK-008CFF?style=for-the-badge" alt="Download signed OpenBonkDS APK"></a>
   <a href="https://maddex712.github.io/OpenBonkDS/"><img src="https://img.shields.io/badge/Explore-Both_Screens-14745c?style=for-the-badge" alt="Interactive screenshot tour"></a>
 </p>
 
@@ -18,13 +18,13 @@
   <a href="#what-changes-with-two-screens">Single screen vs. OpenBonkDS</a> · <a href="#touchscreen-features">Touchscreen features</a> · <a href="GUIDE.md">Setup and controls</a>
 </p>
 
-## Map and upgrade choices
+## [OpenBonkDS v0.1.45-ds.4](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.4)
 
 <p align="center">
-  <a href="shots/compare.png"><img src="shots/compare.png" width="380" alt="Evasion Tome and Firestaff with stat changes and a Take button under each offer"></a>
+  <a href="shots/upgrade-focus.png"><img src="shots/upgrade-focus.png" width="380" alt="The second upgrade is outlined on the lower screen while inventory and stats remain visible above"></a>
   <a href="shots/direction.png"><img src="shots/direction.png" width="380" alt="A gold arrow points toward a boss altar 210 metres away"></a>
 </p>
-<p align="center"><em>Compare two upgrades while your gear stays visible above, or follow the gold arrow to an offscreen target.</em></p>
+<p align="center"><em>Choose upgrades with touch or the D-pad, or follow the gold arrow to an offscreen target.</em></p>
 
 ## What changes with two screens?
 
@@ -39,7 +39,7 @@
 | :---: | :---: |
 | [![The original pause menu between inventory and stats](shots/single-pause.png)](shots/single-pause.png) | [![Paused scene above six touchscreen buttons](shots/pause.png)](shots/pause.png) |
 
-Prefer the controller? Press **Select** to move focus to the touchscreen, then use the D-pad and **A**. Press **B** to go back. On the pause menu, **X** opens your inventory and **Y** opens the Thor’s power, brightness and vibration settings.
+Pause and reward menus take controller focus automatically. Use the D-pad or stick to move and **A** to choose. In a run, press **Select** to switch between gameplay and the map controls. On the pause menu, **X** opens your inventory and **Y** opens the Thor’s power, brightness and vibration settings.
 
 If the lower display becomes unavailable, the corner minimap returns to the top screen.
 
@@ -110,9 +110,9 @@ This setting affects only OpenBonkDS. The Thor’s system brightness stays the s
 
 ## Play on the AYN Thor
 
-You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.3/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
+You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.4/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
 
-[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.3)
+[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.4)
 
 Open **Game → Save profile** in the launcher for **DS updates** and **Thor backups**. [Update or restore a backup](GUIDE.md#updating).
 
