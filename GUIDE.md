@@ -1,10 +1,10 @@
 # OpenBonkDS player guide
 
-[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.4) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
+[Project home](README.md) · [Download](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.5) · [Interactive tour](https://maddex712.github.io/OpenBonkDS/) · [Screenshots](NOTES.md)
 
 ## Installation
 
-Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.4/OpenBonkDS.apk) from the release. Open it on the Thor using the package installer. The DS build has its own app icon and package. Look for **OpenBonkDS** if you also use the original OpenBonk.
+Download [OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.5/OpenBonkDS.apk) from the release. Open it on the Thor using the package installer. The DS build has its own app icon and package. Look for **OpenBonkDS** if you also use the original OpenBonk.
 
 ### Option 1 — Import from a computer
 
@@ -20,9 +20,11 @@ Open **Steam** in the launcher and select **Sign in with Steam**. Use the owning
 
 ### Updating
 
-Tap the launch cover and choose **Game → Save profile → DS updates** to compare your version with the latest GitHub release. **Releases** opens the download page. The check leaves your installed app alone.
+From the title screen, tap **Updates** on the lower panel. In the launcher, open **Updates** or **Game → Save profile → DS updates**. When a newer release is available, choose **Download**, then **Install** and confirm in Android. If Android asks for permission, allow installs from OpenBonkDS and return to **Updates**.
 
-End the current run before installing an update. Open the launcher by tapping the cover immediately after launch. Use **Export profile** and keep a copy outside the app. Install the new OpenBonkDS APK over the existing app. Open the launcher again before playing. If an update fails, keep the installed app and its data until you've checked the package and signature.
+The title screen also shows a reminder when a new release is available. Choose **Later** to dismiss it and open **Updates** whenever you’re ready. You can turn reminders off in the launcher’s **Settings → Check for updates automatically**.
+
+If you’re updating from DS.4 or earlier, [download OpenBonkDS.apk](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.5/OpenBonkDS.apk) and open it on the Thor. Finish your current run first and install over the existing app to keep your saves and settings. **Game → Save profile → Export profile** lets you keep a separate copy of your progress.
 
 ## Using the lower screen
 

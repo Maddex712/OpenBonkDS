@@ -10,7 +10,7 @@
   <a href="https://github.com/Maddex712/OpenBonkDS/releases/latest"><img src="https://img.shields.io/github/v/release/Maddex712/OpenBonkDS?include_prereleases&amp;label=Release" alt="Release"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.4/OpenBonkDS.apk"><img src="https://img.shields.io/badge/Download-OpenBonkDS_APK-008CFF?style=for-the-badge" alt="Download signed OpenBonkDS APK"></a>
+  <a href="https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.5/OpenBonkDS.apk"><img src="https://img.shields.io/badge/Download-OpenBonkDS_APK-008CFF?style=for-the-badge" alt="Download signed OpenBonkDS APK"></a>
   <a href="https://maddex712.github.io/OpenBonkDS/"><img src="https://img.shields.io/badge/Explore-Both_Screens-14745c?style=for-the-badge" alt="Interactive screenshot tour"></a>
 </p>
 
@@ -18,13 +18,15 @@
   <a href="#what-changes-with-two-screens">Single screen vs. OpenBonkDS</a> · <a href="#touchscreen-features">Touchscreen features</a> · <a href="GUIDE.md">Setup and controls</a>
 </p>
 
-## [OpenBonkDS v0.1.45-ds.4](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.4)
+## [OpenBonkDS v0.1.45-ds.5](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.5)
 
 <p align="center">
   <a href="shots/upgrade-focus.png"><img src="shots/upgrade-focus.png" width="380" alt="The second upgrade is outlined on the lower screen while inventory and stats remain visible above"></a>
-  <a href="shots/direction.png"><img src="shots/direction.png" width="380" alt="A gold arrow points toward a boss altar 210 metres away"></a>
+  <a href="shots/title-updates.png"><img src="shots/title-updates.png" width="380" alt="The OpenBonkDS title screen with an Updates button on the lower panel"></a>
 </p>
-<p align="center"><em>Choose upgrades with touch or the D-pad, or follow the gold arrow to an offscreen target.</em></p>
+<p align="center"><em>Choose upgrades on the lower screen, or open Updates from the title screen.</em></p>
+
+Already on DS.5? Use **Updates** on the lower title screen to download future releases.
 
 ## What changes with two screens?
 
@@ -110,9 +112,9 @@ This setting affects only OpenBonkDS. The Thor’s system brightness stays the s
 
 ## Play on the AYN Thor
 
-You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.4/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
+You need your own compatible copy of [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/). [Download OpenBonkDS](https://github.com/Maddex712/OpenBonkDS/releases/download/v0.1.45-ds.5/OpenBonkDS.apk) and open it on your Thor. The [player guide](GUIDE.md) covers installation, controls and saves.
 
-[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.4)
+[Interactive screenshot tour](https://maddex712.github.io/OpenBonkDS/) · [All screenshots](NOTES.md) · [Downloads](https://github.com/Maddex712/OpenBonkDS/releases/tag/v0.1.45-ds.5)
 
 Open **Game → Save profile** in the launcher for **DS updates** and **Thor backups**. [Update or restore a backup](GUIDE.md#updating).
 
